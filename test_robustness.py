@@ -77,9 +77,44 @@ class CommandLine(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temp:
             Path(temp, "make_samples.py").write_bytes((SAMPLES / "make_samples.py").read_bytes())
             subprocess.run([sys.executable, str(Path(temp, "make_samples.py"))], check=True, capture_output=True)
-            for name in ("entra_signins.csv", "entra_signins.json", "phishing_email.eml", "security_4688.txt", "artefact_timestamps.txt"):
+            for name in ("entra_signins.csv", "entra_signins.json", "phishing_email.eml", "security_4688.txt", "artefact_timestamps.txt",
+                         "mobile_money_statement.csv", "mobile_money_statement.pdf"):
                 self.assertEqual(Path(temp, name).read_bytes().replace(b"\r\n", b"\n"),
                                  (SAMPLES / name).read_bytes().replace(b"\r\n", b"\n"), name)
+
+
+class MobileMoneySample(unittest.TestCase):
+    """The fictional statement must be right before any script is judged by it."""
+
+    def setUp(self):
+        with open(SAMPLES / "mobile_money_statement.csv", newline="", encoding="utf-8") as handle:
+            self.rows = list(csv.DictReader(handle))[::-1]  # oldest first
+        for row in self.rows:
+            for name in ("Paid In", "Withdrawn", "Balance"):
+                row[name] = Decimal(row[name].replace(",", "") or 0)
+
+    def test_only_the_planned_gap(self):
+        gaps = [(before["Completion Time"][:10], after["Completion Time"][:10], after["Balance"] - before["Balance"] - after["Paid In"] - after["Withdrawn"])
+                for before, after in zip(self.rows, self.rows[1:])]
+        self.assertEqual([gap for gap in gaps if gap[2]], [("2025-12-13", "2025-12-16", Decimal("-7490.00"))])
+
+    def test_receipts_match_dates_and_details_are_unusable(self):
+        for row in self.rows:
+            when = datetime.fromisoformat(row["Completion Time"])
+            self.assertEqual("0123456789ABCDEFGHIJKLMNOPQRSTUV".index(row["Receipt No."][2]), when.day)
+            self.assertEqual(row["Receipt No."][4:6], "00")
+            self.assertNotRegex(row["Details"], r"(?<!\d)(?:254|0)7\d{8}")  # never a complete phone number
+        counters = [row["Receipt No."][4:] for row in self.rows]
+        self.assertEqual(counters, sorted(counters))
+
+    def test_pdf_holds_every_entry_and_says_it_is_fictional(self):
+        pdf = (SAMPLES / "mobile_money_statement.pdf").read_bytes()
+        pages = pdf.count(b"/Type/Page/")
+        self.assertEqual(pdf.count(b"(FICTIONAL SAMPLE DATA)"), pages)
+        self.assertEqual(pdf.count(b"Not issued by"), pages)
+        for row in self.rows:
+            self.assertIn(b"(" + row["Receipt No."].encode() + b")", pdf)
+            self.assertIn(f"({row['Balance']:,.2f})".encode(), pdf)
 
 
 class EvidenceHash(unittest.TestCase):

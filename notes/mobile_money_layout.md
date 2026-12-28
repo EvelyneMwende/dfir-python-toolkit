@@ -36,7 +36,17 @@ Phone numbers are masked and start with either `2547` or `07`, so the same perso
 
 - Page headers (`Page 2 of 14`), a disclaimer, a verification code and a footer sit between the rows.
 - A stamp can cover part of the table, so text taken from the PDF may be mixed up. Report rows that cannot be read. Never drop them silently.
-- The script reads a CSV or text taken from the statement, not the PDF itself.
+- Statements usually arrive as a PDF, so reading the PDF is the main way in. A CSV with the same columns also works.
+
+## Reading the PDF
+
+- Python alone cannot read PDF tables reliably. This script may use one optional package, `pdfplumber`, loaded only when a PDF is given, with a clear message if it is not installed. CSV input must keep working without it.
+- Statements are often protected with a password. Ask for it at a hidden prompt. Never accept it as a command option, print it or save it.
+- Open the PDF read-only, and print its SHA-256 so that the result can be tied to the exact file.
+- Take the tables page by page, skip repeated headings, and join wrapped lines.
+- Drop slanted letters, such as a stamp or watermark, before reading a table. In `pdfplumber`, keep characters whose `matrix[1]` is 0. Its `upright` flag does not catch them.
+- Compare the transactions with the summary table and with the opening and closing balances, where they are shown.
+- If a page is a picture, as in a scan, say that it cannot be read. Never guess.
 
 ## Checks to build
 
@@ -56,4 +66,16 @@ Then the patterns: splitting into similar amounts, money that leaves soon after 
 
 ## Sample data
 
-A CSV in this layout covering about three months, with invented names, masked numbers ending in `000` to `099`, invented till and pay bill numbers starting with `000`, no logos and no imitation of the PDF. Include charges, a blank account, mixed name styles and both number forms. Add one removed row that breaks the balance, one splitting pattern and one rapid pass-through, along with innocent lookalikes: rent on the same day each month, a group contribution from many senders, and a salary followed by bills.
+`samples/mobile_money_statement.pdf` and `.csv` hold the same entries and are built by `samples/make_samples.py`. The provider, people, shops, numbers and charges are invented, and the PDF says so on every page. The wording of the salary entry and the summary table were not in the statement seen, so confirm both.
+
+| What the script should find | Where |
+| --- | --- |
+| A payment of 7,400 and its charge of 90 taken out, so the balance jumps by 7,490 and the summary no longer agrees | Between 13 and 16 December 2025 |
+| 180,000 from a new sender, taken out in six similar amounts at six agents the same afternoon | 19 November 2025 |
+| 95,000 received late in the evening, with 94,000 sent to a new recipient within seven minutes | 2 December 2025 |
+
+| What it should not single out | Where |
+| --- | --- |
+| Twelve members paying into a savings group, and one member collecting the total | The 10th of each month |
+| The same rent every month | The 5th |
+| A salary followed by bills | The 28th |

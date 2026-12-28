@@ -297,9 +297,204 @@ def timestamps():
     (HERE / "artefact_timestamps.txt").write_bytes(("\n".join(lines) + "\n").encode("utf-8"))
 
 
+def mobile_money():
+    """Three months of a mobile money statement, as a PDF and as a CSV.
+
+    The provider, people, shops, numbers and charges are all invented. The
+    surnames are Swahili words such as mfano (example) and sampuli (sample).
+    """
+    rng = random.Random(254)
+    first, last = datetime(2025, 10, 1), datetime(2025, 12, 31)
+    friends = [("BARAKA MFANO", "2547******011"), ("Neema Sampuli", "07******012"), ("juma kielelezo", "2547******013"),
+               ("AMANI JARIBIO", "07******014"), ("Subira Mfano", "2547******015"), ("IMANI SAMPULI", "07******016")]
+    group = [(f"{name} {'MFANO' if n % 2 else 'SAMPULI'}", f"{'2547' if n % 3 else '07'}******0{20 + n}") for n, name in enumerate(
+        "FARAJA TUMAINI REHEMA BAHATI SALAMA FURAHA ZAWADI PENDO SHUKURU RAHA MALAIKA UPENDO".split())]
+    shops = ["DUKA LA MFANO", "SAMPULI GROCERS", "Kielelezo Cafe", "JARIBIO CHEMIST - MTAA WA MFANO", "MFANO FUEL STATION LTD - SAMPULI ROAD"]
+
+    def step(amount, table):
+        return next((fee for limit, fee in table if amount <= limit), table[-1][1])
+
+    send_fee = [(100, 0), (500, 6), (1000, 12), (2500, 30), (5000, 55), (10000, 90), (20000, 105), (250000, 110)]
+    cash_fee = [(2500, 30), (5000, 70), (10000, 115), (20000, 185), (35000, 200), (50000, 280)]
+    bill_fee = [(100, 0), (1000, 5), (5000, 20), (20000, 60), (250000, 100)]
+    events = []
+
+    def add(when, kind, text, paid_in=0, paid_out=0, fee=0, fee_text="", hide=False):
+        events.append((when, kind, text, paid_in, paid_out, fee, fee_text, hide))
+
+    def send(when, who, amount, **more):
+        add(when, "Customer transfer", f"Customer Transfer to - {who[1]} {who[0]}", 0, amount, step(amount, send_fee), "Customer Transfer of Funds Charge", **more)
+
+    def receive(when, who, amount):
+        add(when, "Received money", f"Funds received from - {who[1]} {who[0]}", amount)
+
+    def bill(when, number, name, amount, account):
+        style = "Pay Bill Online to" if account else "Pay Bill to"
+        add(when, "Pay bill", f"{style} {number} - {name} Acc. {account}".rstrip(), 0, amount, step(amount, bill_fee), "Pay Bill Charge")
+
+    def cash(when, till, name, amount):
+        add(when, "Cash withdrawal", f"Customer Withdrawal At Agent Till {till} - {name}", 0, amount, step(amount, cash_fee), "Withdrawal Charge")
+
+    def at(day, hour=None, spread=59):
+        return day.replace(hour=rng.randint(7, 20) if hour is None else hour, minute=rng.randint(0, spread), second=rng.randint(0, 59))
+
+    day = first
+    while day <= last:
+        for _ in range(rng.choice([0, 1, 1, 2])):
+            choice = rng.random()
+            if choice < 0.45:
+                n = rng.randrange(len(shops))
+                add(at(day), "Merchant payment", f"Merchant Payment to 000{4100 + n} - {shops[n]}", 0, rng.randint(6, 90) * 10)
+            elif choice < 0.62:
+                add(at(day), "Airtime", "Airtime Purchase", 0, rng.choice([20, 50, 50, 100]))
+            elif choice < 0.80:
+                send(at(day), rng.choice(friends), rng.randint(2, 25) * 100)
+            elif choice < 0.92:
+                receive(at(day), rng.choice(friends), rng.randint(2, 30) * 100)
+            else:
+                who = rng.choice(friends)
+                amount = rng.randint(5, 40) * 10
+                add(at(day), "Small business", f"Customer Payment to Small Business to - {who[1]} {who[0]}", 0, amount, step(amount, send_fee), "Customer Transfer of Funds Charge")
+        if day.day == 28:  # salary, then the month's bills: innocent
+            add(at(day, 6), "Salary", "Salary Payment from 000100 - MFANO LOGISTICS LTD", 64500)
+            bill(at(day, 18), "000210", "SAMPULI POWER", rng.randint(18, 26) * 100, "00001234")
+        if day.day == 5:  # rent, the same every month: innocent
+            bill(at(day, 9), "000220", "KIELELEZO HOMES", 18000, "HOUSE 0")
+        if day.day == 8:
+            bill(at(day, 20), "000230", "JARIBIO INTERNET", 2999, "")
+        if day.day == 10:  # a savings group pays in and one member collects: innocent, although it looks like pass-through
+            for who in group:
+                receive(at(day, rng.choice([8, 9, 10, 11, 12])), who, 1000)
+            send(at(day, 14), group[(day.month - 10) * 4], 12000)
+        day += timedelta(days=1)
+    # Lead 1: a large sum from a new sender leaves in similar amounts through different agents the same afternoon.
+    receive(datetime(2025, 11, 19, 12, 41, 7), ("TAJIRI JARIBIO", "07******071"), 180000)
+    for n, (hour, minute, amount) in enumerate([(13, 22, 29500), (13, 58, 29800), (14, 31, 29500), (15, 9, 29900), (15, 47, 29600), (16, 26, 29700)]):
+        cash(datetime(2025, 11, 19, hour, minute, 11 + n * 7), f"000{5200 + n}", f"WAKALA WA MFANO {n + 1}", amount)
+    # Lead 2: money that arrives and leaves within minutes, to someone never paid before.
+    receive(datetime(2025, 12, 2, 22, 14, 36), ("HARAKA SAMPULI", "2547******081"), 95000)
+    send(datetime(2025, 12, 2, 22, 21, 5), ("MGENI KIELELEZO", "07******082"), 94000)
+    # Lead 3: this payment happened, but its rows have been taken out of the statement, so the balance jumps.
+    send(datetime(2025, 12, 16, 11, 5, 42), ("SIRI JARIBIO", "2547******091"), 7400, hide=True)
+
+    events.sort(key=lambda event: event[0])
+    letters = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+    balance, counter, rows, totals = 41250.35, 5000, [], {}
+    opening = balance
+    for when, kind, text, paid_in, paid_out, fee, fee_text, hide in events:
+        counter += rng.randint(900, 4200)
+        tail = "".join(letters[counter // 36 ** power % 36] for power in (3, 2, 1, 0))
+        # Year, month and day characters as in the layout notes, then zeros that mark the number as invented.
+        receipt = f"{letters[when.year - 2006 + 10]}{letters[when.month + 9]}{letters[when.day]}{rng.choice(letters)}00{tail}"
+        parts = [(text, paid_in - paid_out)] + ([(fee_text, -fee)] if fee else [])
+        for part, amount in parts:
+            balance = round(balance + amount, 2)
+            assert balance >= 0, (when, balance)
+            total = totals.setdefault("Charges" if part == fee_text and fee else kind, [0, 0])
+            total[0 if amount > 0 else 1] += abs(amount)
+            if not hide:
+                rows.append([receipt, when.strftime("%Y-%m-%d %H:%M:%S"), part, "Completed",
+                             f"{amount:,.2f}" if amount > 0 else "", f"{amount:,.2f}" if amount < 0 else "", f"{balance:,.2f}"])
+    rows.reverse()  # newest first
+    header = ["Receipt No.", "Completion Time", "Details", "Transaction Status", "Paid In", "Withdrawn", "Balance"]
+    with open(HERE / "mobile_money_statement.csv", "w", newline="", encoding="utf-8") as handle:
+        writer = csv.writer(handle, lineterminator="\n")
+        writer.writerow(header)
+        writer.writerows(rows)
+    summary = [[kind, f"{paid[0]:,.2f}", f"{paid[1]:,.2f}"] for kind, paid in sorted(totals.items())]
+    summary.append(["TOTAL"] + [f"{sum(paid[n] for paid in totals.values()):,.2f}" for n in (0, 1)])
+    statement_pdf(HERE / "mobile_money_statement.pdf", header, rows, summary, f"{opening:,.2f}", rows[0][-1])
+
+
+def statement_pdf(path, header, rows, summary, opening, closing):
+    """Write the statement with nothing but the standard library, so that it can be rebuilt anywhere."""
+    width, height, left = 842, 595, 36  # A4 on its side
+    columns = [82, 104, 214, 104, 82, 88, 96]
+    edges = [left]
+    for column in columns:
+        edges.append(edges[-1] + column)
+    digit = {",": 278, ".": 278, "-": 333, " ": 278}
+
+    def words(x, y, text, size=8, font="F1", colour="0.09 0.13 0.16", right=False):
+        if right:  # only used for amounts, whose character widths are known
+            x -= sum(digit.get(c, 556) for c in text) * size / 1000
+        safe = text.replace("\\", r"\\").replace("(", r"\(").replace(")", r"\)")
+        return f"BT {colour} rg /{font} {size} Tf {x:.2f} {y:.2f} Td ({safe}) Tj ET"
+
+    def wrap(text, limit=36):
+        lines = [""]
+        for word in text.split():
+            if len(lines[-1]) + len(word) + 1 > limit and lines[-1]:
+                lines.append("")
+            lines[-1] = f"{lines[-1]} {word}".strip()
+        return lines
+
+    def table(out, y, header_row, body, edges, amounts):
+        """Draw rows until the page is full. Return the next y and the rows left over."""
+        def line(y1, y2):
+            out.append("0.25 0.37 0.45 RG 0.6 w " + " ".join(f"{x} {y1:.1f} m {x} {y2:.1f} l S" for x in edges) + f" {edges[0]} {y2:.1f} m {edges[-1]} {y2:.1f} l S")
+        out.append(f"0.14 0.21 0.25 rg {edges[0]} {y - 16} {edges[-1] - edges[0]} 16 re f")
+        for n, text in enumerate(header_row):
+            out.append(words(edges[n] + 4, y - 11, text, 8, "F2", "1 1 1"))
+        line(y, y - 16)
+        y -= 16
+        while body:
+            cells = [wrap(text) if n == 2 and len(header_row) == 7 else [text] for n, text in enumerate(body[0])]
+            tall = 10 * max(map(len, cells)) + 5
+            if y - tall < 62:
+                break
+            for n, lines in enumerate(cells):
+                for k, text in enumerate(lines):
+                    right = n in amounts
+                    out.append(words(edges[n + 1] - 4 if right else edges[n] + 4, y - 10 - 10 * k, text, right=right))
+            line(y, y - tall)
+            y -= tall
+            body = body[1:]
+        return y, body
+
+    pages, remaining = [], rows
+    while remaining:
+        # The mark goes underneath, so that it never hides an entry.
+        out = ["q 0.90 0.92 0.93 rg BT /F2 58 Tf 0.891 0.454 -0.454 0.891 150 120 Tm (FICTIONAL SAMPLE DATA) Tj ET Q"]
+        y = height - 40
+        if not pages:
+            out += [words(left, y, "MFANO MONEY FULL STATEMENT", 16, "F2"), words(left, y - 16, "An invented provider. This document was made for software testing and is not a real financial record.", 8.5)]
+            facts = [("Customer Name", "ZAWADI MFANO"), ("Mobile Number", "2547******000"), ("Statement Period", "01 Oct 2025 - 31 Dec 2025"),
+                     ("Opening Balance", opening), ("Closing Balance", closing)]
+            for n, (label, value) in enumerate(facts):
+                out += [words(left, y - 42 - n * 13, label, 9, "F2"), words(left + 110, y - 42 - n * 13, value, 9)]
+            out.append(words(left, y - 122, "SUMMARY", 10, "F2"))
+            y, _ = table(out, y - 130, ["Transaction Type", "Paid In", "Paid Out"], summary, [left, left + 170, left + 280, left + 390], (1, 2))
+            y -= 14
+        y, remaining = table(out, y, header, remaining, edges, (4, 5, 6))
+        pages.append(out)
+    for number, out in enumerate(pages, 1):
+        out.append(words(width - 92, height - 22, f"Page {number} of {len(pages)}"))
+        out.append(words(left, 40, "Fictional sample from the DFIR Python Toolkit. Not issued by, or connected with, any real provider. Statement Verification Code: SAMPLE00", 8))
+
+    objects = [b"<</Type/Catalog/Pages 2 0 R>>", b"", b"<</Type/Font/Subtype/Type1/BaseFont/Helvetica/Encoding/WinAnsiEncoding>>",
+               b"<</Type/Font/Subtype/Type1/BaseFont/Helvetica-Bold/Encoding/WinAnsiEncoding>>",
+               b"<</Title(Fictional mobile money statement)/Subject(Invented sample data for software testing)>>"]
+    kids = []
+    for out in pages:
+        stream = "\n".join(out).encode("cp1252")
+        objects.append(b"<</Length %d>>stream\n%s\nendstream" % (len(stream), stream))
+        objects.append(f"<</Type/Page/Parent 2 0 R/MediaBox[0 0 {width} {height}]/Resources<</Font<</F1 3 0 R/F2 4 0 R>>>>/Contents {len(objects)} 0 R>>".encode())
+        kids.append(f"{len(objects)} 0 R")
+    objects[1] = f"<</Type/Pages/Count {len(kids)}/Kids[{' '.join(kids)}]>>".encode()
+    data, offsets = b"%PDF-1.4\n%\xe2\xe3\xcf\xd3\n", []
+    for number, body in enumerate(objects, 1):
+        offsets.append(len(data))
+        data += b"%d 0 obj\n%s\nendobj\n" % (number, body)
+    table_start = len(data)
+    data += b"xref\n0 %d\n0000000000 65535 f \n" % (len(objects) + 1) + b"".join(b"%010d 00000 n \n" % offset for offset in offsets)
+    path.write_bytes(data + b"trailer<</Size %d/Root 1 0 R/Info 5 0 R>>\nstartxref\n%d\n%%%%EOF\n" % (len(objects) + 1, table_start))
+
+
 if __name__ == "__main__":
     signins()
     phishing()
     process_events()
     timestamps()
+    mobile_money()
     print("Samples rebuilt in", HERE)

@@ -29,7 +29,7 @@ python evidence_hash.py verify samples manifest.csv
 
 ## The sample data
 
-The samples follow one invented incident, the same one as [The Midnight Login](https://evelynemwende.github.io), in the layouts that investigators receive. The attack sits among ordinary activity, so the scripts have to earn their findings.
+Most samples follow one invented incident, the same one as [The Midnight Login](https://evelynemwende.github.io), in the layouts that investigators receive. The attack sits among ordinary activity, so the scripts have to earn their findings.
 
 | File | Modelled on | What is in it |
 | --- | --- | --- |
@@ -38,6 +38,7 @@ The samples follow one invented incident, the same one as [The Midnight Login](h
 | `phishing_email.eml` | A message saved from a mail client | Full routing and authentication headers, encoded text and HTML parts, and an attachment |
 | `security_4688.txt` | Output of `wevtutil qe Security /f:text` | 238 process creation events, including a monitoring agent that uses encoded commands legitimately |
 | `artefact_timestamps.txt` | Values copied from different artefacts | Seven moments from one incident, in the formats that each artefact uses |
+| `mobile_money_statement.pdf` and `.csv` | A Kenyan mobile money statement | Three months from an invented provider: salary, rent and a savings group, with a missing payment, a split withdrawal and money that leaves minutes after it arrives |
 
 `samples/make_samples.py` rebuilds all of them. In the sign-in log, `logon_triage.py` picks one account out of 882 finished sign-ins:
 
@@ -58,7 +59,7 @@ Add `--help` to any script to see its options.
 python -m unittest
 ```
 
-The 35 tests compare results with independent calculations, run every command shown here, and feed the scripts damaged and random data. They run on Windows and Linux after every change.
+The 38 tests compare results with independent calculations, run every command shown here, and feed the scripts damaged and random data. They run on Windows and Linux after every change.
 
 ## Disclaimer
 

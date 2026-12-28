@@ -39,7 +39,7 @@ Released from the top. The order can change if a new threat makes one more urgen
 
 | Order | Script | The question it answers | Theme |
 | --- | --- | --- | --- |
-| 1 | `mobile_money_review.py` | Are there unusual patterns in this mobile money statement, such as splitting, rapid pass-through or new recipients? | Fraud enquiries |
+| 1 | `mobile_money_review.py` | Is this mobile money statement complete and consistent, and are there unusual patterns such as splitting, rapid pass-through or new recipients? Follow the [layout notes](notes/mobile_money_layout.md). | Fraud enquiries |
 | 2 | `m365_audit_timeline.py` | What did this account do in Microsoft 365, in order? Reads a Purview audit log export. | Identity and cloud |
 | 3 | `mailbox_rule_review.py` | Is someone hiding or forwarding mail? Finds suspicious inbox rules and forwarding. | Email fraud |
 | 4 | `chat_export_timeline.py` | What was said, by whom and when? Turns an exported WhatsApp chat into a searchable timeline. | Fraud enquiries |

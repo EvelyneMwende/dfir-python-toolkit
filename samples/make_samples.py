@@ -323,17 +323,17 @@ def mobile_money():
         events.append((when, kind, text, paid_in, paid_out, fee, fee_text, hide))
 
     def send(when, who, amount, **more):
-        add(when, "Customer transfer", f"Customer Transfer to - {who[1]} {who[0]}", 0, amount, step(amount, send_fee), "Customer Transfer of Funds Charge", **more)
+        add(when, "SEND MONEY:", f"Customer Transfer to - {who[1]} {who[0]}", 0, amount, step(amount, send_fee), "Customer Transfer of Funds Charge", **more)
 
     def receive(when, who, amount):
-        add(when, "Received money", f"Funds received from - {who[1]} {who[0]}", amount)
+        add(when, "RECEIVED MONEY:", f"Funds received from - {who[1]} {who[0]}", amount)
 
     def bill(when, number, name, amount, account):
         style = "Pay Bill Online to" if account else "Pay Bill to"
-        add(when, "Pay bill", f"{style} {number} - {name} Acc. {account}".rstrip(), 0, amount, step(amount, bill_fee), "Pay Bill Charge")
+        add(when, "LIPA NA MFANO (PAYBILL):", f"{style} {number} - {name} Acc. {account}".rstrip(), 0, amount, step(amount, bill_fee), "Pay Bill Charge")
 
     def cash(when, till, name, amount):
-        add(when, "Cash withdrawal", f"Customer Withdrawal At Agent Till {till} - {name}", 0, amount, step(amount, cash_fee), "Withdrawal Charge")
+        add(when, "AGENT WITHDRAWAL:", f"Customer Withdrawal At Agent Till {till} - {name}", 0, amount, step(amount, cash_fee), "Withdrawal Charge")
 
     def at(day, hour=None, spread=59):
         return day.replace(hour=rng.randint(7, 20) if hour is None else hour, minute=rng.randint(0, spread), second=rng.randint(0, 59))
@@ -344,9 +344,9 @@ def mobile_money():
             choice = rng.random()
             if choice < 0.45:
                 n = rng.randrange(len(shops))
-                add(at(day), "Merchant payment", f"Merchant Payment to 000{4100 + n} - {shops[n]}", 0, rng.randint(6, 90) * 10)
+                add(at(day), "LIPA NA MFANO (BUY GOODS):", f"Merchant Payment to 000{4100 + n} - {shops[n]}", 0, rng.randint(6, 90) * 10)
             elif choice < 0.62:
-                add(at(day), "Airtime", "Airtime Purchase", 0, rng.choice([20, 50, 50, 100]))
+                add(at(day), "OTHERS:", "Airtime Purchase", 0, rng.choice([20, 50, 50, 100]))
             elif choice < 0.80:
                 send(at(day), rng.choice(friends), rng.randint(2, 25) * 100)
             elif choice < 0.92:
@@ -354,12 +354,14 @@ def mobile_money():
             else:
                 who = rng.choice(friends)
                 amount = rng.randint(5, 40) * 10
-                add(at(day), "Small business", f"Customer Payment to Small Business to - {who[1]} {who[0]}", 0, amount, step(amount, send_fee), "Customer Transfer of Funds Charge")
+                add(at(day), "SEND MONEY:", f"Customer Payment to Small Business to - {who[1]} {who[0]}", 0, amount, step(amount, send_fee), "Customer Transfer of Funds Charge")
         if day.day == 28:  # salary, then the month's bills: innocent
-            add(at(day, 6), "Salary", "Salary Payment from 000100 - MFANO LOGISTICS LTD", 64500)
+            add(at(day, 6), "OTHERS:", "Salary Payment from 000100 - MFANO LOGISTICS LTD", 64500)
             bill(at(day, 18), "000210", "SAMPULI POWER", rng.randint(18, 26) * 100, "00001234")
         if day.day == 5:  # rent, the same every month: innocent
             bill(at(day, 9), "000220", "KIELELEZO HOMES", 18000, "HOUSE 0")
+        if day.day == 15:  # cash takings paid in at an agent: innocent
+            add(at(day, 17), "AGENT DEPOSIT:", "Deposit of Funds at Agent Till 0005300 - WAKALA WA SAMPULI", rng.randint(4, 9) * 1000)
         if day.day == 8:
             bill(at(day, 20), "000230", "JARIBIO INTERNET", 2999, "")
         if day.day == 10:  # a savings group pays in and one member collects: innocent, although it looks like pass-through
@@ -379,18 +381,20 @@ def mobile_money():
 
     events.sort(key=lambda event: event[0])
     letters = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
-    balance, counter, rows, totals = 41250.35, 5000, [], {}
-    opening = balance
+    balance, rows = 41250.35, []
+    types = ["SEND MONEY:", "RECEIVED MONEY:", "AGENT DEPOSIT:", "AGENT WITHDRAWAL:", "LIPA NA MFANO (PAYBILL):", "LIPA NA MFANO (BUY GOODS):", "OTHERS:"]
+    totals = {kind: [0, 0] for kind in types}
     for when, kind, text, paid_in, paid_out, fee, fee_text, hide in events:
-        counter += rng.randint(900, 4200)
+        # The running part climbs with time and starts again about every ten days, as in the statements seen.
+        counter = int((when - first).total_seconds() * 1.85 + 700000) % 36 ** 4
         tail = "".join(letters[counter // 36 ** power % 36] for power in (3, 2, 1, 0))
-        # Year, month and day characters as in the layout notes, then zeros that mark the number as invented.
-        receipt = f"{letters[when.year - 2006 + 10]}{letters[when.month + 9]}{letters[when.day]}{rng.choice(letters)}00{tail}"
+        # Year, month and day characters as in the layout notes, with final zeros that mark the number as invented.
+        receipt = f"{letters[when.year - 2006 + 10]}{letters[when.month + 9]}{letters[when.day]}{rng.choice(letters)}{tail}00"
         parts = [(text, paid_in - paid_out)] + ([(fee_text, -fee)] if fee else [])
         for part, amount in parts:
             balance = round(balance + amount, 2)
             assert balance >= 0, (when, balance)
-            total = totals.setdefault("Charges" if part == fee_text and fee else kind, [0, 0])
+            total = totals["OTHERS:" if part == fee_text and fee else kind]
             total[0 if amount > 0 else 1] += abs(amount)
             if not hide:
                 rows.append([receipt, when.strftime("%Y-%m-%d %H:%M:%S"), part, "Completed",
@@ -401,12 +405,12 @@ def mobile_money():
         writer = csv.writer(handle, lineterminator="\n")
         writer.writerow(header)
         writer.writerows(rows)
-    summary = [[kind, f"{paid[0]:,.2f}", f"{paid[1]:,.2f}"] for kind, paid in sorted(totals.items())]
-    summary.append(["TOTAL"] + [f"{sum(paid[n] for paid in totals.values()):,.2f}" for n in (0, 1)])
-    statement_pdf(HERE / "mobile_money_statement.pdf", header, rows, summary, f"{opening:,.2f}", rows[0][-1])
+    summary = [[kind, f"{paid[0]:,.2f}", f"{paid[1]:,.2f}"] for kind, paid in totals.items()]
+    summary.append(["TOTAL:"] + [f"{sum(paid[n] for paid in totals.values()):,.2f}" for n in (0, 1)])
+    statement_pdf(HERE / "mobile_money_statement.pdf", header, rows, summary)
 
 
-def statement_pdf(path, header, rows, summary, opening, closing):
+def statement_pdf(path, header, rows, summary):
     """Write the statement with nothing but the standard library, so that it can be rebuilt anywhere."""
     width, height, left = 842, 595, 36  # A4 on its side
     columns = [82, 104, 214, 104, 82, 88, 96]
@@ -458,14 +462,18 @@ def statement_pdf(path, header, rows, summary, opening, closing):
         out = ["q 0.90 0.92 0.93 rg BT /F2 58 Tf 0.891 0.454 -0.454 0.891 150 120 Tm (FICTIONAL SAMPLE DATA) Tj ET Q"]
         y = height - 40
         if not pages:
-            out += [words(left, y, "MFANO MONEY FULL STATEMENT", 16, "F2"), words(left, y - 16, "An invented provider. This document was made for software testing and is not a real financial record.", 8.5)]
-            facts = [("Customer Name", "ZAWADI MFANO"), ("Mobile Number", "2547******000"), ("Statement Period", "01 Oct 2025 - 31 Dec 2025"),
-                     ("Opening Balance", opening), ("Closing Balance", closing)]
+            out += [words(290, y, "MFANO MONEY STATEMENT", 19, "F2"), words(left, y - 18, "An invented provider. This document was made for software testing and is not a real financial record.", 8.5)]
+            facts = [("Customer Name:", "ZAWADI MFANO"), ("Mobile Number:", "07******000"), ("Email Address:", "zawadi@mfano.example"),
+                     ("Statement Period:", "01 Oct 2025 - 31 Dec 2025"), ("Request Date:", "31 Dec 2025")]
             for n, (label, value) in enumerate(facts):
-                out += [words(left, y - 42 - n * 13, label, 9, "F2"), words(left + 110, y - 42 - n * 13, value, 9)]
-            out.append(words(left, y - 122, "SUMMARY", 10, "F2"))
-            y, _ = table(out, y - 130, ["Transaction Type", "Paid In", "Paid Out"], summary, [left, left + 170, left + 280, left + 390], (1, 2))
-            y -= 14
+                out += [words(left, y - 42 - n * 14, label, 9, "F2"), words(left + 230, y - 42 - n * 14, value, 9)]
+            # Real statements carry a stamp and a QR code here. These boxes hold their place and say what this is.
+            out.append("0.25 0.37 0.45 RG 1.5 w 440 455 190 70 re S 700 455 70 70 re S")
+            out += [words(462, 500, "Sample stamp, not an approval", 10, "F2"), words(462, 482, "Made for software testing", 9), words(712, 494, "No QR code", 8), words(712, 482, "in this sample", 7)]
+            out.append(words(385, y - 124, "SUMMARY", 13, "F2"))
+            y, _ = table(out, y - 132, ["TRANSACTION TYPE", "PAID IN", "PAID OUT"], summary, [left, left + 460, left + 610, edges[-1]], (1, 2))
+            out.append(words(340, y - 20, "DETAILED STATEMENT", 13, "F2"))
+            y -= 28
         y, remaining = table(out, y, header, remaining, edges, (4, 5, 6))
         pages.append(out)
     for number, out in enumerate(pages, 1):

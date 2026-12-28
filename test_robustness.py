@@ -96,16 +96,18 @@ class MobileMoneySample(unittest.TestCase):
     def test_only_the_planned_gap(self):
         gaps = [(before["Completion Time"][:10], after["Completion Time"][:10], after["Balance"] - before["Balance"] - after["Paid In"] - after["Withdrawn"])
                 for before, after in zip(self.rows, self.rows[1:])]
-        self.assertEqual([gap for gap in gaps if gap[2]], [("2025-12-13", "2025-12-16", Decimal("-7490.00"))])
+        self.assertEqual([gap for gap in gaps if gap[2]], [("2025-12-15", "2025-12-16", Decimal("-7490.00"))])
 
     def test_receipts_match_dates_and_details_are_unusable(self):
         for row in self.rows:
             when = datetime.fromisoformat(row["Completion Time"])
             self.assertEqual("0123456789ABCDEFGHIJKLMNOPQRSTUV".index(row["Receipt No."][2]), when.day)
-            self.assertEqual(row["Receipt No."][4:6], "00")
+            self.assertEqual(row["Receipt No."][8:], "00")
             self.assertNotRegex(row["Details"], r"(?<!\d)(?:254|0)7\d{8}")  # never a complete phone number
-        counters = [row["Receipt No."][4:] for row in self.rows]
-        self.assertEqual(counters, sorted(counters))
+        # The running part climbs, and starts again about every ten days.
+        counters = [row["Receipt No."][4:8] for row in self.rows]
+        restarts = sum(later < earlier for earlier, later in zip(counters, counters[1:]))
+        self.assertIn(restarts, range(8, 10))
 
     def test_pdf_holds_every_entry_and_says_it_is_fictional(self):
         pdf = (SAMPLES / "mobile_money_statement.pdf").read_bytes()

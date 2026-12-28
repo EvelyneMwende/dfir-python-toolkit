@@ -1,6 +1,14 @@
 # Notes for `mobile_money_review.py`
 
-How a Kenyan M-PESA full statement is laid out, as seen in a 2024 statement. Every example below is invented. Confirm against current documentation, because the layout may have changed.
+How a Kenyan M-PESA full statement is laid out, as seen in parts of two 2024 statements. Every example below is invented. Confirm against current documentation, because the layout may have changed.
+
+## First page
+
+- A title, then `Customer Name:`, `Mobile Number:`, `Email Address:`, `Statement Period:` (`01 Oct 2025 - 31 Dec 2025`) and `Request Date:`. The holder's number and email are shown in full, unlike the numbers in the rows, so mask them in the output too.
+- A stamp and a QR code beside those details.
+- A `SUMMARY` table with the columns `TRANSACTION TYPE`, `PAID IN` and `PAID OUT`. The rows seen were `SEND MONEY:`, `RECEIVED MONEY:`, `AGENT DEPOSIT:`, `AGENT WITHDRAWAL:`, `LIPA NA M-PESA (PAYBILL):`, `LIPA NA M-PESA (BUY GOODS):`, `OTHERS:` and `TOTAL:`. Amounts out are positive here, although they are negative in the rows.
+- A `DETAILED STATEMENT` heading, then the first rows.
+- No opening or closing balance is stated. Work out the opening balance from the oldest row.
 
 ## Columns, in order
 
@@ -45,7 +53,7 @@ Phone numbers are masked and start with either `2547` or `07`, so the same perso
 - Open the PDF read-only, and print its SHA-256 so that the result can be tied to the exact file.
 - Take the tables page by page, skip repeated headings, and join wrapped lines.
 - Drop slanted letters, such as a stamp or watermark, before reading a table. In `pdfplumber`, keep characters whose `matrix[1]` is 0. Its `upright` flag does not catch them.
-- Compare the transactions with the summary table and with the opening and closing balances, where they are shown.
+- Tell the summary table from the transaction table by its headings, not by its position.
 - If a page is a picture, as in a scan, say that it cannot be read. Never guess.
 
 ## Checks to build
@@ -53,8 +61,9 @@ Phone numbers are masked and start with either `2547` or `07`, so the same perso
 Integrity comes first, because an altered or incomplete statement undermines everything after it.
 
 1. **Running balance.** Each balance must equal the one before it, plus money in, less money out. Report every gap with its amount and the two rows around it. A gap can mean a missing, edited or unreadable row, so it is a question to ask, not proof of tampering.
-2. **Receipt numbers against dates.** In the statement seen, the third character gives the day (`1` to `9`, then `A` for 10, up to `V` for 31), and characters five to ten rise with time. The first two characters appear to give the year and month. This was worked out from one statement and is not documented, so confirm it and present a mismatch as a weak lead.
-3. **Duplicates and pages.** Repeated rows, and missing pages when page numbers are present.
+2. **Summary against rows.** The summary's paid in and paid out totals must equal the sum of the rows, and its own lines must add up to its total. A difference that equals a balance gap is a stronger lead than either alone. Use the totals, because it is not known which line includes charges.
+3. **Receipt numbers against dates.** In both statements seen, the third character gives the day (`1` to `9`, then `A` for 10, up to `V` for 31). The first two appear to give the year and month. The later characters climb with time but start again after roughly ten days, so compare them only within a day or two. This was worked out from the statements and is not documented, so confirm it and present a mismatch as a weak lead.
+4. **Duplicates and pages.** Repeated rows, and missing pages when page numbers are present.
 
 Then the patterns: splitting into similar amounts, money that leaves soon after it arrives, new recipients of large amounts, many senders to one account, activity at unusual hours, and totals by type and by counterparty.
 
@@ -66,11 +75,11 @@ Then the patterns: splitting into similar amounts, money that leaves soon after 
 
 ## Sample data
 
-`samples/mobile_money_statement.pdf` and `.csv` hold the same entries and are built by `samples/make_samples.py`. The provider, people, shops, numbers and charges are invented, and the PDF says so on every page. The wording of the salary entry and the summary table were not in the statement seen, so confirm both.
+`samples/mobile_money_statement.pdf` and `.csv` hold the same entries and are built by `samples/make_samples.py`. The provider, people, shops, numbers and charges are invented, and the PDF says so on every page. The first page follows the layout above, with marked boxes in place of the stamp and QR code. The wording of the salary and agent deposit entries, and placing airtime and charges under `OTHERS:`, are assumptions, so confirm them. The summary uses `LIPA NA MFANO`, so match the words in brackets.
 
 | What the script should find | Where |
 | --- | --- |
-| A payment of 7,400 and its charge of 90 taken out, so the balance jumps by 7,490 and the summary no longer agrees | Between 13 and 16 December 2025 |
+| A payment of 7,400 and its charge of 90 taken out, so the balance jumps by 7,490 and the paid out total is 7,490 more than the rows | Between 15 and 16 December 2025 |
 | 180,000 from a new sender, taken out in six similar amounts at six agents the same afternoon | 19 November 2025 |
 | 95,000 received late in the evening, with 94,000 sent to a new recipient within seven minutes | 2 December 2025 |
 
@@ -78,4 +87,5 @@ Then the patterns: splitting into similar amounts, money that leaves soon after 
 | --- | --- |
 | Twelve members paying into a savings group, and one member collecting the total | The 10th of each month |
 | The same rent every month | The 5th |
+| Cash paid in at an agent | The 15th |
 | A salary followed by bills | The 28th |

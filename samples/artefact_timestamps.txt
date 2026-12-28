@@ -5,3 +5,4 @@
 789347638  iPhone notification for the approved MFA prompt (Apple Cocoa)
 1767657927  Linux log server, message received (Unix seconds)
 639032516460000000  VPN client database, session start (.NET ticks)
+0x2019d356547edc01  Registry, ShutdownTime (FILETIME, bytes as shown in a hex viewer)

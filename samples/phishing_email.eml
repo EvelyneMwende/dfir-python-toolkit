@@ -6,6 +6,10 @@ Received: from mail.supplier-invoices.example (mail.supplier-invoices.example
  <j.wambua@corp.example>; Mon, 05 Jan 2026 16:42:08 +0300
 Received: from [127.0.0.1] (localhost) by mail.supplier-invoices.example with
  ESMTPA; Mon, 05 Jan 2026 13:42:05 +0000
+Received-SPF: SoftFail (mx01.corp.example: domain of transitioning
+ accounts@supplier-invoices.example discourages use of 203.0.113.140 as
+ permitted sender) client-ip=203.0.113.140;
+ helo=mail.supplier-invoices.example;
 Authentication-Results: mx01.corp.example; spf=softfail
  smtp.mailfrom=supplier-invoices.example; dkim=none; dmarc=fail
  header.from=supplier-invoices.example
@@ -16,6 +20,9 @@ Subject: Overdue invoice INV-20418, action required today
 Date: Mon, 05 Jan 2026 16:42:05 +0300
 Message-ID: <20260105134205.7F31A2@mail.supplier-invoices.example>
 X-Mailer: PHPMailer 6.9.1
+X-Originating-IP: [203.0.113.77]
+X-Spam-Status:
+ No, score=4.1 required=5.0 tests=HTML_MESSAGE,SPF_SOFTFAIL,DMARC_MISSING
 MIME-Version: 1.0
 Content-Type: multipart/mixed; boundary="----=_Part_81023_1187702.1767620525"
 

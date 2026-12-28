@@ -16,7 +16,9 @@ import ipaddress
 import re
 import sys
 from collections import Counter
-from email import message_from_bytes, policy
+from email import message_from_bytes
+from email.errors import HeaderParseError
+from email.header import decode_header
 from urllib.parse import urlsplit
 
 # Names ending in these are treated as files, not domains.
@@ -96,12 +98,23 @@ def extract(text, include_private=True):
     return found
 
 
+def read_header(value):
+    """Return a header as text, decoding encoded words such as =?utf-8?B?...?= where possible."""
+    value = re.sub(r"\r?\n(?=[ \t])", "", str(value))
+    try:
+        parts = decode_header(value)
+        return "".join(part if isinstance(part, str) else part.decode(charset or "latin-1", errors="replace") for part, charset in parts)
+    except (HeaderParseError, LookupError, ValueError):
+        return value
+
+
 def read_email(raw):
     """Return the searchable text of a saved email, with a SHA-256 line for each attachment."""
-    message = message_from_bytes(raw, policy=policy.default)
+    # The older, forgiving parser is used on purpose: evidence is often damaged.
+    message = message_from_bytes(raw)
     # These headers look like email addresses or domains but identify the message, not a sender.
     skip = {"message-id", "references", "in-reply-to"}
-    pieces = [f"{name}: {value}" for name, value in message.items() if name.lower() not in skip]
+    pieces = [f"{name}: {read_header(value)}" for name, value in message.raw_items() if name.lower() not in skip]
     for part in message.walk():
         if part.is_multipart():
             continue

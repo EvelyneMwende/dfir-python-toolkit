@@ -3,6 +3,7 @@
 
   python timestamp_decoder.py 134121284400000000
   python timestamp_decoder.py 1767571200 --offset +03:00
+  python timestamp_decoder.py 0x2019d356547edc01
   python timestamp_decoder.py --file samples/artefact_timestamps.txt
 
 Every format that gives a plausible date is listed, because a bare number can
@@ -79,9 +80,14 @@ def main(argv=None):
             parser.error(f"not a number: {text}")
         print(f"{text}  {note}".rstrip())
         matches = decode(value)
+        digits = text[2:]
+        if text.lower().startswith("0x") and len(digits) in (8, 16):
+            # Hex viewers show Windows values lowest byte first, so try that order too.
+            swapped = Decimal(int.from_bytes(bytes.fromhex(digits), "little"))
+            matches += [(f"{name}, reversed", when) for name, when in decode(swapped)]
         for name, when in matches:
             local = f"   {when.astimezone(args.offset).isoformat(sep=' ')}" if args.offset else ""
-            print(f"  {name:24} {when.isoformat(sep=' ')}{local}")
+            print(f"  {name:34} {when.isoformat(sep=' ')}{local}")
         if not matches:
             print("  No plausible date between 1995 and 2040")
             status = 1

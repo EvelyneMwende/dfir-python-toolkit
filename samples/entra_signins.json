@@ -1,0 +1,4362 @@
+[
+  {
+    "id": "0d6d1064-f8ec-48c2-9569-679fb6853feb",
+    "createdDateTime": "2026-01-06T11:19:22Z",
+    "userDisplayName": "R Njeri",
+    "userPrincipalName": "r.njeri@corp.example",
+    "userId": "7f999a88-91d2-467e-b1da-fcc3b093d19c",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "847ea986-ce40-487f-9755-d137b6523a58",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "2b9f5730-26c1-48fc-988a-f87140fef366",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "6b4b3711-8452-42bd-afca-9a35eb877d16",
+    "createdDateTime": "2026-01-06T10:46:25Z",
+    "userDisplayName": "L Akinyi",
+    "userPrincipalName": "l.akinyi@corp.example",
+    "userId": "b24bd542-ae95-4e5e-9e2a-69883276bc2c",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "4e99b04b-c7f1-4933-bba3-53fbdef0dfd7",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "66e921f0-58d8-40e6-a8d1-a6c0d873527f",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "cda19f7d-cec6-43f9-a64e-d0a5010887cf",
+    "createdDateTime": "2026-01-06T10:42:31Z",
+    "userDisplayName": "J Wambua",
+    "userPrincipalName": "j.wambua@corp.example",
+    "userId": "7a8bdf04-4c51-4c95-97ae-692d37d8074a",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "4f1f8b5d-7584-493a-ba47-3efb8b5ee7fa",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "6becb3c9-1895-4446-96c4-73ee72d798c6",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "17801219-4294-4d62-903e-784e94899c57",
+    "createdDateTime": "2026-01-06T10:38:04Z",
+    "userDisplayName": "K Ndungu",
+    "userPrincipalName": "k.ndungu@corp.example",
+    "userId": "c5df01a4-efc3-421a-8827-6c4aa06cf228",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "c4853c1f-496d-4049-9d3f-78157db0c51a",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "b0bc3814-716d-4147-88c4-e8b3fb5f5b1d",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "399b129f-5bd6-43e0-8a4a-8e52f0807d28",
+    "createdDateTime": "2026-01-06T10:35:07Z",
+    "userDisplayName": "D Mutua",
+    "userPrincipalName": "d.mutua@corp.example",
+    "userId": "fb819b38-e035-4e65-b4ea-ae5076a82518",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "0c80f42d-8683-4a82-85a5-98aeb74ba7d7",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "88d5559a-8bff-4d52-903b-75dd9da796f1",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "f26407bf-521e-4b22-a9f6-e03012a7fd85",
+    "createdDateTime": "2026-01-06T10:31:54Z",
+    "userDisplayName": "G Mwikali",
+    "userPrincipalName": "g.mwikali@corp.example",
+    "userId": "3bfbac5d-14e9-48cb-b7b0-6962ea6b0dae",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "ef56a31e-3c05-4fbd-bbc3-aab0edbe9a0b",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "28dbe396-fc5f-44f3-aae7-dd444676c93a",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "18848cfa-574e-4c70-83ef-6caeb603c737",
+    "createdDateTime": "2026-01-06T10:25:27Z",
+    "userDisplayName": "G Kimani",
+    "userPrincipalName": "g.kimani@corp.example",
+    "userId": "cc5654cb-d06a-4326-b273-65b089ed5cd0",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "85470e9a-7639-48d5-9c9d-de9a989917a4",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "6ae4c0e3-ad2d-4aed-b84f-344b59819957",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "cea16147-5460-4053-abc4-867cc419a9fe",
+    "createdDateTime": "2026-01-06T10:08:55Z",
+    "userDisplayName": "H Jepkosgei",
+    "userPrincipalName": "h.jepkosgei@corp.example",
+    "userId": "b073d620-673f-4fd9-b99b-ceddee310fbd",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "784c64ff-dc48-478c-ba57-e1de8ed1f1d9",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "00ff3b4a-66e0-44e1-9bd2-c3c72e5b5386",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "6bf202ff-b7f5-4fb0-9272-43e0e120aa81",
+    "createdDateTime": "2026-01-06T10:01:14Z",
+    "userDisplayName": "C Wanjiru",
+    "userPrincipalName": "c.wanjiru@corp.example",
+    "userId": "de0bf099-fc0a-4da4-959c-b16cd9e05bca",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "a4e8f5bc-835f-4b1e-9e62-d00ae20290a0",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "ca7dfd5d-19d2-4e88-88f1-def6bb3a9200",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "04222bee-f7ca-47c9-ab44-0b95e990075e",
+    "createdDateTime": "2026-01-06T09:34:45Z",
+    "userDisplayName": "T Moraa",
+    "userPrincipalName": "t.moraa@corp.example",
+    "userId": "b8ff393d-d6cd-4860-83ea-ca3ea3d1c99c",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "ab7c163d-9f4e-47ca-ac1e-95b1e83f3fdf",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "1bb21836-d6ec-41ee-8ac6-c8991ed36fd3",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "92256bd1-37b3-459b-a069-f857573f0eea",
+    "createdDateTime": "2026-01-06T09:24:51Z",
+    "userDisplayName": "P Musyoka",
+    "userPrincipalName": "p.musyoka@corp.example",
+    "userId": "54c25f6b-d0d2-4845-b15e-9e1da8c07c1a",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "ff7184d8-9b17-4c39-9443-b8064ef3c927",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "6e3c465f-6c71-474c-a944-26eaf00c451c",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "a4bb0cc2-0d6e-4a5c-a347-8ba3120baff7",
+    "createdDateTime": "2026-01-06T09:11:11Z",
+    "userDisplayName": "L Akinyi",
+    "userPrincipalName": "l.akinyi@corp.example",
+    "userId": "b24bd542-ae95-4e5e-9e2a-69883276bc2c",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "2e12f27d-5581-4863-9071-3741713de65b",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "66e921f0-58d8-40e6-a8d1-a6c0d873527f",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "94490b8c-f1e9-4a42-843f-98ee0900321c",
+    "createdDateTime": "2026-01-06T09:08:19Z",
+    "userDisplayName": "S Okoth",
+    "userPrincipalName": "s.okoth@corp.example",
+    "userId": "305c139b-58ff-4dd0-b2eb-89e8cf7edbef",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "f7738bda-af84-469e-9964-ae99bfac4466",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "5f0fa0fb-4d86-4974-b670-23af79c76e9c",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "9c016676-4c14-4e90-83fb-871ef0cc733a",
+    "createdDateTime": "2026-01-06T09:02:42Z",
+    "userDisplayName": "N Kariuki",
+    "userPrincipalName": "n.kariuki@corp.example",
+    "userId": "e38a5c24-c757-4011-9154-ee45212d7bd5",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "e21b1c2f-af73-49e8-8203-0b2b311b6197",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "6b0d5444-9c58-4ca3-8b05-cd8d517333ad",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "94408fc8-5c76-4bd1-ba60-284a78770b58",
+    "createdDateTime": "2026-01-06T09:02:20Z",
+    "userDisplayName": "S Maina",
+    "userPrincipalName": "s.maina@corp.example",
+    "userId": "9fc8c651-1a1d-47c4-b0c2-1f724601ecf4",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "511c437e-f020-4c70-b761-626fee8abead",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "9488afa7-5647-4304-84f1-b3a14ecf50bb",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "7dc909d5-c856-4a22-a158-8c28eefcd661",
+    "createdDateTime": "2026-01-06T08:55:57Z",
+    "userDisplayName": "H Jepkosgei",
+    "userPrincipalName": "h.jepkosgei@corp.example",
+    "userId": "b073d620-673f-4fd9-b99b-ceddee310fbd",
+    "appId": "ab0469a5-c2ba-4ff7-b9d4-9080df2db07e",
+    "appDisplayName": "Office 365 Exchange Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "460160b7-833d-41e5-adb1-ee6975463351",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "00ff3b4a-66e0-44e1-9bd2-c3c72e5b5386",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "a733e26f-3708-43c8-b847-dc572f401b92",
+    "createdDateTime": "2026-01-06T08:54:44Z",
+    "userDisplayName": "G Kimani",
+    "userPrincipalName": "g.kimani@corp.example",
+    "userId": "cc5654cb-d06a-4326-b273-65b089ed5cd0",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "4f8bbe92-4dd6-45b4-9f2d-36a6171a0a64",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "6ae4c0e3-ad2d-4aed-b84f-344b59819957",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "c992a2ae-5a94-48a4-8781-1efdafa912d2",
+    "createdDateTime": "2026-01-06T08:42:20Z",
+    "userDisplayName": "O Gathoni",
+    "userPrincipalName": "o.gathoni@corp.example",
+    "userId": "7851058b-23ad-41e3-ba47-a022f1e3560d",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "70cc24a4-46eb-4fa8-89b8-4bfc70867cf5",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "695d5435-d0c8-4a01-98c7-aba1149f2da7",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "439a4490-5701-4ea3-8579-e3996a9e16d1",
+    "createdDateTime": "2026-01-06T08:41:54Z",
+    "userDisplayName": "F Adhiambo",
+    "userPrincipalName": "f.adhiambo@corp.example",
+    "userId": "7f7694a8-a772-4064-be52-28593d02ab59",
+    "appId": "ab0469a5-c2ba-4ff7-b9d4-9080df2db07e",
+    "appDisplayName": "Office 365 Exchange Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "f75fb5ad-dde0-468c-8d88-725953f25f7f",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "ceda05b0-ae24-4a63-b473-801033975c0d",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "b02b1809-58d7-4a1d-8665-a396f450d547",
+    "createdDateTime": "2026-01-06T08:41:18Z",
+    "userDisplayName": "O Gathoni",
+    "userPrincipalName": "o.gathoni@corp.example",
+    "userId": "7851058b-23ad-41e3-ba47-a022f1e3560d",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "39d3a44c-ab07-4ed6-bfd0-322c610d9b02",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "695d5435-d0c8-4a01-98c7-aba1149f2da7",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "fba4f8df-84c4-4fd9-8df6-06d9088aa24a",
+    "createdDateTime": "2026-01-06T08:40:03Z",
+    "userDisplayName": "G Kimani",
+    "userPrincipalName": "g.kimani@corp.example",
+    "userId": "cc5654cb-d06a-4326-b273-65b089ed5cd0",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "87ab1561-661a-469d-8493-b6ff67932b69",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "6ae4c0e3-ad2d-4aed-b84f-344b59819957",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "4d65a56f-dbec-43a6-8026-a290ebe09255",
+    "createdDateTime": "2026-01-06T08:34:54Z",
+    "userDisplayName": "I Njoroge",
+    "userPrincipalName": "i.njoroge@corp.example",
+    "userId": "b5e463a9-7520-4006-b699-237421670139",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "d941894c-72ca-49e8-a1f9-4a0692c46543",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "446cf39c-c0c1-48ac-a661-f9b2f7284d05",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "e467a832-9f45-4514-82ea-e8b83e2e3a0c",
+    "createdDateTime": "2026-01-06T08:31:03Z",
+    "userDisplayName": "H Abdi",
+    "userPrincipalName": "h.abdi@corp.example",
+    "userId": "ec9a24c8-99f3-4dd1-b821-84c3bb92870b",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "c4a4b803-446d-4d6d-9d7f-a74341af9c86",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "6a9c7c8b-79d4-4075-897c-ea5a0ebdfe40",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "8ff0da16-4ffb-4eae-a2c8-3fa6105e22bc",
+    "createdDateTime": "2026-01-06T08:29:28Z",
+    "userDisplayName": "W Kibet",
+    "userPrincipalName": "w.kibet@corp.example",
+    "userId": "b74b07e1-88c0-4daa-9211-92cac75e7724",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "8e47fbd6-5b8a-4e51-8d27-4256a23a7162",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "b548e72a-1001-43b4-858e-fe9b8c47013c",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "36f30fa0-df62-4aba-b05f-a979ef00e001",
+    "createdDateTime": "2026-01-06T08:22:14Z",
+    "userDisplayName": "T Moraa",
+    "userPrincipalName": "t.moraa@corp.example",
+    "userId": "b8ff393d-d6cd-4860-83ea-ca3ea3d1c99c",
+    "appId": "ab0469a5-c2ba-4ff7-b9d4-9080df2db07e",
+    "appDisplayName": "Office 365 Exchange Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "facfab7f-d009-4052-a0cc-89fb35b0fa31",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "1bb21836-d6ec-41ee-8ac6-c8991ed36fd3",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "796812d7-76bf-48ea-8aa4-c5fb6ebd4167",
+    "createdDateTime": "2026-01-06T08:16:50Z",
+    "userDisplayName": "F Adhiambo",
+    "userPrincipalName": "f.adhiambo@corp.example",
+    "userId": "7f7694a8-a772-4064-be52-28593d02ab59",
+    "appId": "ab0469a5-c2ba-4ff7-b9d4-9080df2db07e",
+    "appDisplayName": "Office 365 Exchange Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "347055b5-c291-42da-af39-b7c3a9493df1",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "ceda05b0-ae24-4a63-b473-801033975c0d",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "41d8d847-ac82-4293-879c-7a9f4f00679e",
+    "createdDateTime": "2026-01-06T08:16:32Z",
+    "userDisplayName": "E Kilonzo",
+    "userPrincipalName": "e.kilonzo@corp.example",
+    "userId": "1a9eca6b-4294-4260-a20c-2a23e852f2a2",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "7e8e14c4-869f-43cf-a824-2770385119d8",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "a79b0c13-cfa2-46e7-b424-7ea3ac65dea0",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "7bd2a988-be43-4260-b164-54a4c32ab883",
+    "createdDateTime": "2026-01-06T08:02:15Z",
+    "userDisplayName": "E Achieng",
+    "userPrincipalName": "e.achieng@corp.example",
+    "userId": "2c753854-647e-425b-af7c-17507335f501",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "a0f9f699-3be7-4b26-a781-3354c1a89217",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "8c14b9a1-82a0-4e4a-a66b-dcf3cfaa2e14",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "b7d54d31-087c-49b1-bd71-b9fe9c54a64c",
+    "createdDateTime": "2026-01-06T07:54:01Z",
+    "userDisplayName": "M Nyambura",
+    "userPrincipalName": "m.nyambura@corp.example",
+    "userId": "77053f32-df07-4122-80fb-c1a327d11e45",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "73b8b0d9-dda4-47be-9720-f598d1af9138",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "6b721163-3cdb-42c0-8778-82ea436aab0b",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "2f82aec0-bf14-4752-a471-acaf6caac5d3",
+    "createdDateTime": "2026-01-06T07:51:13Z",
+    "userDisplayName": "B Otieno",
+    "userPrincipalName": "b.otieno@corp.example",
+    "userId": "9a2f79e6-0b1a-4bce-901b-a04516f81cdd",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "0c374afd-21dd-4d9f-b810-ed2558a57a75",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "6597fe15-6e4e-449d-bcfa-a2cd5cf991cd",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "94636d19-af2a-4ed9-a497-6ac1b2d3d07b",
+    "createdDateTime": "2026-01-06T07:44:00Z",
+    "userDisplayName": "I Njoroge",
+    "userPrincipalName": "i.njoroge@corp.example",
+    "userId": "b5e463a9-7520-4006-b699-237421670139",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "06dcf125-5da6-4341-9076-ac05e3b4898a",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "446cf39c-c0c1-48ac-a661-f9b2f7284d05",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "eaa399e6-4e58-4751-bf9d-7c0647117daf",
+    "createdDateTime": "2026-01-06T07:43:01Z",
+    "userDisplayName": "I Njoroge",
+    "userPrincipalName": "i.njoroge@corp.example",
+    "userId": "b5e463a9-7520-4006-b699-237421670139",
+    "appId": "ab0469a5-c2ba-4ff7-b9d4-9080df2db07e",
+    "appDisplayName": "Office 365 Exchange Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "cf879a6b-4601-499f-8d3c-86bcd455fe35",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "446cf39c-c0c1-48ac-a661-f9b2f7284d05",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "92784d50-e8e5-4e58-a769-2ca158359cad",
+    "createdDateTime": "2026-01-06T07:07:40Z",
+    "userDisplayName": "H Abdi",
+    "userPrincipalName": "h.abdi@corp.example",
+    "userId": "ec9a24c8-99f3-4dd1-b821-84c3bb92870b",
+    "appId": "ab0469a5-c2ba-4ff7-b9d4-9080df2db07e",
+    "appDisplayName": "Office 365 Exchange Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "d5b1c3a5-3dd1-432c-b23c-79ccb67cf8fc",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "6a9c7c8b-79d4-4075-897c-ea5a0ebdfe40",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "eb795d0d-ab48-49f6-88cb-00cb0df10841",
+    "createdDateTime": "2026-01-06T06:58:17Z",
+    "userDisplayName": "D Mutua",
+    "userPrincipalName": "d.mutua@corp.example",
+    "userId": "fb819b38-e035-4e65-b4ea-ae5076a82518",
+    "appId": "ab0469a5-c2ba-4ff7-b9d4-9080df2db07e",
+    "appDisplayName": "Office 365 Exchange Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "dfebbf26-9d77-497c-b635-034b1d6b30e5",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "88d5559a-8bff-4d52-903b-75dd9da796f1",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "37c17f6c-8e17-41ed-b371-1283757d069a",
+    "createdDateTime": "2026-01-06T06:57:08Z",
+    "userDisplayName": "A Kamau",
+    "userPrincipalName": "a.kamau@corp.example",
+    "userId": "f1640ff8-d059-403c-b0d5-295ffc6e627d",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "29c0e803-4ca2-4037-80a3-2786e3543aba",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "8ee674ba-8cf4-4076-8f6e-7c5e3c7f3889",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "d454eb3f-96ce-428f-afcb-d67b5bc96ac0",
+    "createdDateTime": "2026-01-06T06:49:01Z",
+    "userDisplayName": "R Njeri",
+    "userPrincipalName": "r.njeri@corp.example",
+    "userId": "7f999a88-91d2-467e-b1da-fcc3b093d19c",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "3cc12e4c-b0e3-4fab-a2c8-4b28b855211e",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "2b9f5730-26c1-48fc-988a-f87140fef366",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "378dd91c-6d9a-4cf7-a90b-31531e1732bb",
+    "createdDateTime": "2026-01-06T06:27:46Z",
+    "userDisplayName": "M Rotich",
+    "userPrincipalName": "m.rotich@corp.example",
+    "userId": "7ad43197-4045-456d-bafa-5be51e1e2cf4",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "dfce0920-89f4-4e87-909e-89a33d0c23c6",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "bcee1eeb-aae2-4f27-9893-33598c69d1d4",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "ead8e57b-cdcd-4dd0-8db8-1ed2e65d3705",
+    "createdDateTime": "2026-01-06T06:13:48Z",
+    "userDisplayName": "R Atieno",
+    "userPrincipalName": "r.atieno@corp.example",
+    "userId": "a2e19158-4e62-4c1b-899e-7780efe15a39",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "d5913d10-bf07-4b2e-b52e-59e491775953",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "6faf5465-1fb9-4268-8e0d-c28ba1370bc8",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "4f2e7c4d-a8ee-4b32-9560-d2f86b128a91",
+    "createdDateTime": "2026-01-06T06:09:50Z",
+    "userDisplayName": "G Mwikali",
+    "userPrincipalName": "g.mwikali@corp.example",
+    "userId": "3bfbac5d-14e9-48cb-b7b0-6962ea6b0dae",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "711979e8-a57a-433c-aba3-bfeebd6b902d",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA completed in Azure AD"
+    },
+    "deviceDetail": {
+      "deviceId": "28dbe396-fc5f-44f3-aae7-dd444676c93a",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "f4850f9b-98d7-464a-a0be-7efb2bec95de",
+    "createdDateTime": "2026-01-06T06:08:31Z",
+    "userDisplayName": "G Kimani",
+    "userPrincipalName": "g.kimani@corp.example",
+    "userId": "cc5654cb-d06a-4326-b273-65b089ed5cd0",
+    "appId": "ab0469a5-c2ba-4ff7-b9d4-9080df2db07e",
+    "appDisplayName": "Office 365 Exchange Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "680f9424-320c-411b-a0a3-749832aebaca",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "6ae4c0e3-ad2d-4aed-b84f-344b59819957",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "857b69f2-b66d-42d7-aadd-234628a1d59f",
+    "createdDateTime": "2026-01-06T06:03:36Z",
+    "userDisplayName": "C Odhiambo",
+    "userPrincipalName": "c.odhiambo@corp.example",
+    "userId": "02dda59b-d365-43e2-ae8d-2653dda09d7a",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "9a64efb4-db87-4a8b-b3bb-89e0a1d4ab28",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "4e5f81e4-e434-4192-9234-133cc39a95f5",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "cdff0103-494b-4530-a0c7-570e5c0460ea",
+    "createdDateTime": "2026-01-06T06:02:07Z",
+    "userDisplayName": "A Kamau",
+    "userPrincipalName": "a.kamau@corp.example",
+    "userId": "f1640ff8-d059-403c-b0d5-295ffc6e627d",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "c62899df-a3c5-494f-9459-ec2762147c05",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "8ee674ba-8cf4-4076-8f6e-7c5e3c7f3889",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "bed13f2b-91b6-49f1-bd4b-7818c04d38ef",
+    "createdDateTime": "2026-01-06T06:01:01Z",
+    "userDisplayName": "E Kilonzo",
+    "userPrincipalName": "e.kilonzo@corp.example",
+    "userId": "1a9eca6b-4294-4260-a20c-2a23e852f2a2",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "6d52e3ef-2468-419a-ae27-f92a28ad825e",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA completed in Azure AD"
+    },
+    "deviceDetail": {
+      "deviceId": "a79b0c13-cfa2-46e7-b424-7ea3ac65dea0",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "636c0060-82fa-42a3-bd45-c59ea2a45d96",
+    "createdDateTime": "2026-01-06T06:00:52Z",
+    "userDisplayName": "E Kilonzo",
+    "userPrincipalName": "e.kilonzo@corp.example",
+    "userId": "1a9eca6b-4294-4260-a20c-2a23e852f2a2",
+    "appId": "ab0469a5-c2ba-4ff7-b9d4-9080df2db07e",
+    "appDisplayName": "Office 365 Exchange Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "4cd3606b-5ff4-4c02-be12-fb46da0ca86a",
+    "conditionalAccessStatus": "notApplied",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 50074,
+      "failureReason": "Strong Authentication is required.",
+      "additionalDetails": null
+    },
+    "deviceDetail": {
+      "deviceId": "a79b0c13-cfa2-46e7-b424-7ea3ac65dea0",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "e91aa5e4-6d47-4b7d-82b6-eac221b72477",
+    "createdDateTime": "2026-01-06T05:58:23Z",
+    "userDisplayName": "H Abdi",
+    "userPrincipalName": "h.abdi@corp.example",
+    "userId": "ec9a24c8-99f3-4dd1-b821-84c3bb92870b",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "460592a5-d5c9-4b89-84ad-a05f943797fa",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "6a9c7c8b-79d4-4075-897c-ea5a0ebdfe40",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "a73d52bc-c8ff-4e80-80a0-579babab9cdc",
+    "createdDateTime": "2026-01-06T05:54:34Z",
+    "userDisplayName": "S Okoth",
+    "userPrincipalName": "s.okoth@corp.example",
+    "userId": "305c139b-58ff-4dd0-b2eb-89e8cf7edbef",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "ad2fa227-6367-46c5-86a8-af445967612f",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "5f0fa0fb-4d86-4974-b670-23af79c76e9c",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "9e549b2c-4d46-47db-8245-cfe8fbac85eb",
+    "createdDateTime": "2026-01-06T05:54:15Z",
+    "userDisplayName": "W Muthoni",
+    "userPrincipalName": "w.muthoni@corp.example",
+    "userId": "b029d040-1fe0-435e-b6c6-36601c1996ec",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "944ffce8-a3ff-4101-9599-be2dd595912e",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "023e78c8-d29d-47ae-947d-4fa972a911bd",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "dae395ff-1e57-4ce3-97dd-8ea08d1d3467",
+    "createdDateTime": "2026-01-06T05:53:44Z",
+    "userDisplayName": "M Rotich",
+    "userPrincipalName": "m.rotich@corp.example",
+    "userId": "7ad43197-4045-456d-bafa-5be51e1e2cf4",
+    "appId": "ab0469a5-c2ba-4ff7-b9d4-9080df2db07e",
+    "appDisplayName": "Office 365 Exchange Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "d11e969a-4e0c-4750-92f4-bf4ec1e1dbf3",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA completed in Azure AD"
+    },
+    "deviceDetail": {
+      "deviceId": "bcee1eeb-aae2-4f27-9893-33598c69d1d4",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "f519ac71-b243-4bd9-b5c6-39b31cb867b1",
+    "createdDateTime": "2026-01-06T05:53:35Z",
+    "userDisplayName": "M Rotich",
+    "userPrincipalName": "m.rotich@corp.example",
+    "userId": "7ad43197-4045-456d-bafa-5be51e1e2cf4",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "994790ca-4e85-4b76-8c19-4f59cd9bce42",
+    "conditionalAccessStatus": "notApplied",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 50074,
+      "failureReason": "Strong Authentication is required.",
+      "additionalDetails": null
+    },
+    "deviceDetail": {
+      "deviceId": "bcee1eeb-aae2-4f27-9893-33598c69d1d4",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "07ec1b6f-709a-4c7b-9ea1-29d2833874ea",
+    "createdDateTime": "2026-01-06T05:49:13Z",
+    "userDisplayName": "C Wanjiru",
+    "userPrincipalName": "c.wanjiru@corp.example",
+    "userId": "de0bf099-fc0a-4da4-959c-b16cd9e05bca",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "9e616019-2179-4d42-ad97-f657562c3fbe",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "ca7dfd5d-19d2-4e88-88f1-def6bb3a9200",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "82890ffa-cca4-45d9-9f19-a2b2a43d0461",
+    "createdDateTime": "2026-01-06T05:49:04Z",
+    "userDisplayName": "C Wanjiru",
+    "userPrincipalName": "c.wanjiru@corp.example",
+    "userId": "de0bf099-fc0a-4da4-959c-b16cd9e05bca",
+    "appId": "ab0469a5-c2ba-4ff7-b9d4-9080df2db07e",
+    "appDisplayName": "Office 365 Exchange Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "152d20f7-af0c-4e49-8d03-f02075f957e2",
+    "conditionalAccessStatus": "notApplied",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 50074,
+      "failureReason": "Strong Authentication is required.",
+      "additionalDetails": null
+    },
+    "deviceDetail": {
+      "deviceId": "ca7dfd5d-19d2-4e88-88f1-def6bb3a9200",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "254d4b02-2763-4d45-b028-fed16da52416",
+    "createdDateTime": "2026-01-06T05:42:10Z",
+    "userDisplayName": "B Otieno",
+    "userPrincipalName": "b.otieno@corp.example",
+    "userId": "9a2f79e6-0b1a-4bce-901b-a04516f81cdd",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "fe8dff5a-f783-43cb-a9f1-62ce689cb3df",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA completed in Azure AD"
+    },
+    "deviceDetail": {
+      "deviceId": "6597fe15-6e4e-449d-bcfa-a2cd5cf991cd",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "f4e07d6e-7e93-416b-8343-fc9e24fcd4ca",
+    "createdDateTime": "2026-01-06T05:39:11Z",
+    "userDisplayName": "N Wafula",
+    "userPrincipalName": "n.wafula@corp.example",
+    "userId": "5717ee75-f270-47fd-87a1-56557d11fe26",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "35eacad7-b581-4cbb-a1f9-7dd2b4582b5f",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "e8e934a8-e893-4bab-9812-29291d26d18c",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "d5e4871e-0510-4e03-a9be-99ec3c954078",
+    "createdDateTime": "2026-01-06T05:36:07Z",
+    "userDisplayName": "F Kiprop",
+    "userPrincipalName": "f.kiprop@corp.example",
+    "userId": "31677ba0-5257-4de0-949c-d5401aa941a4",
+    "appId": "ab0469a5-c2ba-4ff7-b9d4-9080df2db07e",
+    "appDisplayName": "Office 365 Exchange Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "5cf7f8bc-b32a-48e3-b05c-e623a6c17fec",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "ab3321fb-7a51-4432-aa6e-1e98e346ab17",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "69df4e63-5adb-40c6-b0e5-55c60f7dfcc5",
+    "createdDateTime": "2026-01-06T05:32:37Z",
+    "userDisplayName": "K Chebet",
+    "userPrincipalName": "k.chebet@corp.example",
+    "userId": "85fb14cd-5421-434f-8de0-a7ba2434a37d",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "9a3fe1c2-8f8b-42c7-85f2-d8ca5873c4fd",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "0c78d5a9-54fc-4cd5-a476-05f5765df192",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "2bdc546b-e490-41ee-8c56-38370450c79b",
+    "createdDateTime": "2026-01-06T05:31:49Z",
+    "userDisplayName": "K Chebet",
+    "userPrincipalName": "k.chebet@corp.example",
+    "userId": "85fb14cd-5421-434f-8de0-a7ba2434a37d",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "343092a5-de54-49d7-b629-304d18458c75",
+    "conditionalAccessStatus": "notApplied",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 50126,
+      "failureReason": "Error validating credentials due to invalid username or password.",
+      "additionalDetails": null
+    },
+    "deviceDetail": {
+      "deviceId": "0c78d5a9-54fc-4cd5-a476-05f5765df192",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "54a3cbd2-a8d2-4e3d-bbca-46710a3388f8",
+    "createdDateTime": "2026-01-06T05:28:47Z",
+    "userDisplayName": "F Adhiambo",
+    "userPrincipalName": "f.adhiambo@corp.example",
+    "userId": "7f7694a8-a772-4064-be52-28593d02ab59",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "5a9b58dc-7e4a-4d05-8ab7-4040f2ef9071",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "ceda05b0-ae24-4a63-b473-801033975c0d",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "583826fa-a137-4bb9-a449-ac6d6d460898",
+    "createdDateTime": "2026-01-06T05:27:58Z",
+    "userDisplayName": "F Adhiambo",
+    "userPrincipalName": "f.adhiambo@corp.example",
+    "userId": "7f7694a8-a772-4064-be52-28593d02ab59",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "cccd8952-6d2b-473b-b252-7d4c98212141",
+    "conditionalAccessStatus": "notApplied",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 50126,
+      "failureReason": "Error validating credentials due to invalid username or password.",
+      "additionalDetails": null
+    },
+    "deviceDetail": {
+      "deviceId": "ceda05b0-ae24-4a63-b473-801033975c0d",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "061214ad-a76e-42f0-97af-94c5e0a03815",
+    "createdDateTime": "2026-01-06T05:27:06Z",
+    "userDisplayName": "B Cherono",
+    "userPrincipalName": "b.cherono@corp.example",
+    "userId": "4c86625f-13d7-423c-93e9-d58574a12dec",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "614e19bd-657e-43f7-b36f-6fac99df407f",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "c62518a0-c623-4849-87c7-ea197b302a71",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "aa57a6fe-457e-4e12-b90c-a8a5703530d3",
+    "createdDateTime": "2026-01-06T05:25:19Z",
+    "userDisplayName": "L Omondi",
+    "userPrincipalName": "l.omondi@corp.example",
+    "userId": "2ba69b61-2fb9-475d-9286-90dd651ddde1",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "aa55839b-3476-4613-9f53-bd4aef2fef11",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "9af39cdb-2dca-4c9f-85cb-de07b74c0641",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "b8717f71-ad4d-4b6e-a898-ff1534987f9b",
+    "createdDateTime": "2026-01-06T05:20:56Z",
+    "userDisplayName": "N Kariuki",
+    "userPrincipalName": "n.kariuki@corp.example",
+    "userId": "e38a5c24-c757-4011-9154-ee45212d7bd5",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "c3a3f49d-01ba-4077-985c-c32a0fdf90b5",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA completed in Azure AD"
+    },
+    "deviceDetail": {
+      "deviceId": "6b0d5444-9c58-4ca3-8b05-cd8d517333ad",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "e5c0197d-2a24-44b5-bb1c-d584ba81124c",
+    "createdDateTime": "2026-01-06T05:20:53Z",
+    "userDisplayName": "E Achieng",
+    "userPrincipalName": "e.achieng@corp.example",
+    "userId": "2c753854-647e-425b-af7c-17507335f501",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "e463cd85-c3ac-4744-a0d2-ac4d51fcfbd8",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "8c14b9a1-82a0-4e4a-a66b-dcf3cfaa2e14",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "d1cb325b-5389-41f0-b9a6-1b4034972d59",
+    "createdDateTime": "2026-01-06T05:16:13Z",
+    "userDisplayName": "H Jepkosgei",
+    "userPrincipalName": "h.jepkosgei@corp.example",
+    "userId": "b073d620-673f-4fd9-b99b-ceddee310fbd",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "9e79bb92-97be-4f24-9ca6-4f465e2b2d05",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "00ff3b4a-66e0-44e1-9bd2-c3c72e5b5386",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "525389c4-1401-4506-98a9-9a3c869aa868",
+    "createdDateTime": "2026-01-06T05:12:05Z",
+    "userDisplayName": "A Hassan",
+    "userPrincipalName": "a.hassan@corp.example",
+    "userId": "1dffadfa-612c-4c01-ae66-66d745b11ec2",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "be884fd7-4c9e-451a-b777-17c409fbe1c5",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "e038c21a-589a-4330-b655-a175ac30a985",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "5fe18d12-7c03-419e-9dc3-128a77192cbe",
+    "createdDateTime": "2026-01-06T05:11:56Z",
+    "userDisplayName": "A Hassan",
+    "userPrincipalName": "a.hassan@corp.example",
+    "userId": "1dffadfa-612c-4c01-ae66-66d745b11ec2",
+    "appId": "ab0469a5-c2ba-4ff7-b9d4-9080df2db07e",
+    "appDisplayName": "Office 365 Exchange Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "b2d21cfc-00fc-492f-85fb-3fb1f398941a",
+    "conditionalAccessStatus": "notApplied",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 50074,
+      "failureReason": "Strong Authentication is required.",
+      "additionalDetails": null
+    },
+    "deviceDetail": {
+      "deviceId": "e038c21a-589a-4330-b655-a175ac30a985",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "0e19bbaa-c8bd-46f8-8d16-564177205a40",
+    "createdDateTime": "2026-01-06T05:09:45Z",
+    "userDisplayName": "B Cherono",
+    "userPrincipalName": "b.cherono@corp.example",
+    "userId": "4c86625f-13d7-423c-93e9-d58574a12dec",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "fec142f0-1a48-49dd-9593-c52b79002a92",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "c62518a0-c623-4849-87c7-ea197b302a71",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "db7ee79f-0bcd-419c-8ed4-9d3e8770c116",
+    "createdDateTime": "2026-01-06T05:09:39Z",
+    "userDisplayName": "P Musyoka",
+    "userPrincipalName": "p.musyoka@corp.example",
+    "userId": "54c25f6b-d0d2-4845-b15e-9e1da8c07c1a",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "348f639c-0599-445c-a27b-f268b832fcc4",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "6e3c465f-6c71-474c-a944-26eaf00c451c",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "1138bd5c-872f-4a38-ab84-4165241e973e",
+    "createdDateTime": "2026-01-06T05:02:48Z",
+    "userDisplayName": "F Kiprop",
+    "userPrincipalName": "f.kiprop@corp.example",
+    "userId": "31677ba0-5257-4de0-949c-d5401aa941a4",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "b0194706-3248-411e-8da5-d4769015a15d",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "ab3321fb-7a51-4432-aa6e-1e98e346ab17",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "ac8f303c-da72-45a7-b6ba-9f25b5f9b355",
+    "createdDateTime": "2026-01-06T05:01:35Z",
+    "userDisplayName": "W Kibet",
+    "userPrincipalName": "w.kibet@corp.example",
+    "userId": "b74b07e1-88c0-4daa-9211-92cac75e7724",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "6427d10d-87e8-46ca-9d93-f8e0515eb15a",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "b548e72a-1001-43b4-858e-fe9b8c47013c",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "987bd902-c645-468f-9648-d53cfdef3cdb",
+    "createdDateTime": "2026-01-06T04:58:07Z",
+    "userDisplayName": "D Mutua",
+    "userPrincipalName": "d.mutua@corp.example",
+    "userId": "fb819b38-e035-4e65-b4ea-ae5076a82518",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "ae8e1856-48e6-4430-b2ee-bf18641c000c",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA completed in Azure AD"
+    },
+    "deviceDetail": {
+      "deviceId": "88d5559a-8bff-4d52-903b-75dd9da796f1",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "ec45b91f-a1d2-4763-becb-5564c607e79f",
+    "createdDateTime": "2026-01-06T04:52:57Z",
+    "userDisplayName": "O Gathoni",
+    "userPrincipalName": "o.gathoni@corp.example",
+    "userId": "7851058b-23ad-41e3-ba47-a022f1e3560d",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "170b00d4-efa6-4f4a-9ca3-aac245d2e0a1",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "695d5435-d0c8-4a01-98c7-aba1149f2da7",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "16148b5c-18f7-4bfb-aa9f-fb3f66faf395",
+    "createdDateTime": "2026-01-06T04:51:12Z",
+    "userDisplayName": "S Maina",
+    "userPrincipalName": "s.maina@corp.example",
+    "userId": "9fc8c651-1a1d-47c4-b0c2-1f724601ecf4",
+    "appId": "ab0469a5-c2ba-4ff7-b9d4-9080df2db07e",
+    "appDisplayName": "Office 365 Exchange Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "215986ec-275d-4f5e-acbb-b8a63ca32a48",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA completed in Azure AD"
+    },
+    "deviceDetail": {
+      "deviceId": "9488afa7-5647-4304-84f1-b3a14ecf50bb",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "96106983-f9a9-4b28-b0ea-9bd5fef2e668",
+    "createdDateTime": "2026-01-06T04:46:16Z",
+    "userDisplayName": "D Wairimu",
+    "userPrincipalName": "d.wairimu@corp.example",
+    "userId": "32d394ac-3f83-473d-adbc-ca9041142dae",
+    "appId": "ab0469a5-c2ba-4ff7-b9d4-9080df2db07e",
+    "appDisplayName": "Office 365 Exchange Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "d58da6f5-49ec-4032-a362-2453f219c6d6",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "a1c4820c-ec27-4ecb-b7c0-050502343ff0",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "65205680-d8bc-444b-ade1-e0736d6fc6db",
+    "createdDateTime": "2026-01-06T04:41:34Z",
+    "userDisplayName": "J Ouma",
+    "userPrincipalName": "j.ouma@corp.example",
+    "userId": "2b27f904-7284-4030-9a8e-6a20654d3d12",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "e18bda17-5535-4ca3-be78-3cc1647a797f",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "b6f3d5d8-52c0-4f06-baa6-d9d6ddb8e51c",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "8e7759d2-f82d-4a83-92af-0badc39c8400",
+    "createdDateTime": "2026-01-06T04:38:22Z",
+    "userDisplayName": "N Wafula",
+    "userPrincipalName": "n.wafula@corp.example",
+    "userId": "5717ee75-f270-47fd-87a1-56557d11fe26",
+    "appId": "ab0469a5-c2ba-4ff7-b9d4-9080df2db07e",
+    "appDisplayName": "Office 365 Exchange Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "02ed93c6-cab7-4f74-96b0-aa82a178d173",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "e8e934a8-e893-4bab-9812-29291d26d18c",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "1fc92eba-3ffa-44e8-91b0-a41b28589d15",
+    "createdDateTime": "2026-01-06T04:38:13Z",
+    "userDisplayName": "N Wafula",
+    "userPrincipalName": "n.wafula@corp.example",
+    "userId": "5717ee75-f270-47fd-87a1-56557d11fe26",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "5dae3469-699a-4471-8b00-3172d2561665",
+    "conditionalAccessStatus": "notApplied",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 50074,
+      "failureReason": "Strong Authentication is required.",
+      "additionalDetails": null
+    },
+    "deviceDetail": {
+      "deviceId": "e8e934a8-e893-4bab-9812-29291d26d18c",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "a781f9ef-504f-4456-8f11-1cd1057590cf",
+    "createdDateTime": "2026-01-06T04:36:12Z",
+    "userDisplayName": "R Njeri",
+    "userPrincipalName": "r.njeri@corp.example",
+    "userId": "7f999a88-91d2-467e-b1da-fcc3b093d19c",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "d97f7041-05bb-4a9e-80c1-075bfe1439d0",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "2b9f5730-26c1-48fc-988a-f87140fef366",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "c7eb5771-e506-4810-b727-dc7f3ca8b706",
+    "createdDateTime": "2026-01-06T04:32:41Z",
+    "userDisplayName": "I Njoroge",
+    "userPrincipalName": "i.njoroge@corp.example",
+    "userId": "b5e463a9-7520-4006-b699-237421670139",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "8fee78be-d564-49b1-b8ab-58ff6a634849",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "446cf39c-c0c1-48ac-a661-f9b2f7284d05",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "0752297a-af81-4d5b-99ae-01aec01adf02",
+    "createdDateTime": "2026-01-06T04:32:13Z",
+    "userDisplayName": "B Cherono",
+    "userPrincipalName": "b.cherono@corp.example",
+    "userId": "4c86625f-13d7-423c-93e9-d58574a12dec",
+    "appId": "ab0469a5-c2ba-4ff7-b9d4-9080df2db07e",
+    "appDisplayName": "Office 365 Exchange Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "bba9c4b1-7373-474f-bf32-bda4747ccbf1",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA completed in Azure AD"
+    },
+    "deviceDetail": {
+      "deviceId": "c62518a0-c623-4849-87c7-ea197b302a71",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "5575462b-ca58-4fab-8cc0-4968f1debb4d",
+    "createdDateTime": "2026-01-06T04:31:55Z",
+    "userDisplayName": "B Cherono",
+    "userPrincipalName": "b.cherono@corp.example",
+    "userId": "4c86625f-13d7-423c-93e9-d58574a12dec",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "12a5eb39-b9a5-4a4e-a6e1-8cee5ecc71e0",
+    "conditionalAccessStatus": "notApplied",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 50126,
+      "failureReason": "Error validating credentials due to invalid username or password.",
+      "additionalDetails": null
+    },
+    "deviceDetail": {
+      "deviceId": "c62518a0-c623-4849-87c7-ea197b302a71",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "633cdc7f-e9ae-4d21-a4fb-8cba0e9c8c5e",
+    "createdDateTime": "2026-01-06T04:28:55Z",
+    "userDisplayName": "K Ndungu",
+    "userPrincipalName": "k.ndungu@corp.example",
+    "userId": "c5df01a4-efc3-421a-8827-6c4aa06cf228",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "8396f0b4-1e75-4479-aee3-e7f9aaa6014b",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA completed in Azure AD"
+    },
+    "deviceDetail": {
+      "deviceId": "b0bc3814-716d-4147-88c4-e8b3fb5f5b1d",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "b6345bf6-f063-43ff-9d34-6acb14ad08ba",
+    "createdDateTime": "2026-01-06T04:28:46Z",
+    "userDisplayName": "T Moraa",
+    "userPrincipalName": "t.moraa@corp.example",
+    "userId": "b8ff393d-d6cd-4860-83ea-ca3ea3d1c99c",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "b6dc6842-29ab-42c6-88f3-4167442fcc8e",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "1bb21836-d6ec-41ee-8ac6-c8991ed36fd3",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "b28f01ee-c1ca-4389-82e9-33ada50bdb3f",
+    "createdDateTime": "2026-01-06T04:28:37Z",
+    "userDisplayName": "T Moraa",
+    "userPrincipalName": "t.moraa@corp.example",
+    "userId": "b8ff393d-d6cd-4860-83ea-ca3ea3d1c99c",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "14986541-5a03-4952-8d5c-9dde5ca4f3cd",
+    "conditionalAccessStatus": "notApplied",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 50074,
+      "failureReason": "Strong Authentication is required.",
+      "additionalDetails": null
+    },
+    "deviceDetail": {
+      "deviceId": "1bb21836-d6ec-41ee-8ac6-c8991ed36fd3",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "0a24d0a8-720a-4bd4-bc19-74f98f738369",
+    "createdDateTime": "2026-01-06T04:27:14Z",
+    "userDisplayName": "R Atieno",
+    "userPrincipalName": "r.atieno@corp.example",
+    "userId": "a2e19158-4e62-4c1b-899e-7780efe15a39",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "ccf87086-b011-4b8f-811f-537319ae9c05",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA completed in Azure AD"
+    },
+    "deviceDetail": {
+      "deviceId": "6faf5465-1fb9-4268-8e0d-c28ba1370bc8",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "30d388fd-27e5-49b5-b9bb-a3eccdfadb60",
+    "createdDateTime": "2026-01-06T04:26:39Z",
+    "userDisplayName": "J Wambua",
+    "userPrincipalName": "j.wambua@corp.example",
+    "userId": "7a8bdf04-4c51-4c95-97ae-692d37d8074a",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "36997053-d2b2-45d4-8977-be707c6c6c7c",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA completed in Azure AD"
+    },
+    "deviceDetail": {
+      "deviceId": "6becb3c9-1895-4446-96c4-73ee72d798c6",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "ce902a94-2cae-4042-a0cf-1557a3fea547",
+    "createdDateTime": "2026-01-06T04:26:05Z",
+    "userDisplayName": "T Koech",
+    "userPrincipalName": "t.koech@corp.example",
+    "userId": "854e6a1c-8858-43ed-99f7-58b387a8f6a2",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "58f8e516-05da-44d3-80cc-2399e82fc1cc",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "63618923-61a0-45c3-b1cd-3cbc82995d28",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "755dad37-85b8-4391-a172-06947a473969",
+    "createdDateTime": "2026-01-06T04:22:17Z",
+    "userDisplayName": "E Achieng",
+    "userPrincipalName": "e.achieng@corp.example",
+    "userId": "2c753854-647e-425b-af7c-17507335f501",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "0da60463-95a2-437a-ac54-fa157e45e9d4",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "8c14b9a1-82a0-4e4a-a66b-dcf3cfaa2e14",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "61c1f992-e4ba-4052-87e9-14fb703956ec",
+    "createdDateTime": "2026-01-06T04:21:52Z",
+    "userDisplayName": "M Nyambura",
+    "userPrincipalName": "m.nyambura@corp.example",
+    "userId": "77053f32-df07-4122-80fb-c1a327d11e45",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "9fc4d841-f424-4c86-b264-d04f30de54ed",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "6b721163-3cdb-42c0-8778-82ea436aab0b",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "4c91dcfd-1eff-4b4f-9881-c2bef030a4ea",
+    "createdDateTime": "2026-01-06T04:21:04Z",
+    "userDisplayName": "L Akinyi",
+    "userPrincipalName": "l.akinyi@corp.example",
+    "userId": "b24bd542-ae95-4e5e-9e2a-69883276bc2c",
+    "appId": "ab0469a5-c2ba-4ff7-b9d4-9080df2db07e",
+    "appDisplayName": "Office 365 Exchange Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "d58dea75-1aa8-4c06-b0d1-62c410479b6b",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "66e921f0-58d8-40e6-a8d1-a6c0d873527f",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "3e0afc24-adb8-4aea-bb47-3ad9afcff81b",
+    "createdDateTime": "2026-01-06T04:20:55Z",
+    "userDisplayName": "L Akinyi",
+    "userPrincipalName": "l.akinyi@corp.example",
+    "userId": "b24bd542-ae95-4e5e-9e2a-69883276bc2c",
+    "appId": "ab0469a5-c2ba-4ff7-b9d4-9080df2db07e",
+    "appDisplayName": "Office 365 Exchange Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "f95679ea-b8f7-4148-8a09-9d791dc194e3",
+    "conditionalAccessStatus": "notApplied",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 50074,
+      "failureReason": "Strong Authentication is required.",
+      "additionalDetails": null
+    },
+    "deviceDetail": {
+      "deviceId": "66e921f0-58d8-40e6-a8d1-a6c0d873527f",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "8af5fd8a-5e35-4627-a111-5ffe22db8e69",
+    "createdDateTime": "2026-01-05T23:13:58Z",
+    "userDisplayName": "J Wambua",
+    "userPrincipalName": "j.wambua@corp.example",
+    "userId": "7a8bdf04-4c51-4c95-97ae-692d37d8074a",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "203.0.113.77",
+    "clientAppUsed": "Browser",
+    "correlationId": "cb0072da-6226-43ab-b99b-a4c0f02458ea",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA completed in Azure AD"
+    },
+    "deviceDetail": {
+      "deviceId": "",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 142.0.0",
+      "isCompliant": false,
+      "isManaged": false,
+      "trustType": ""
+    },
+    "location": {
+      "city": "Amsterdam",
+      "state": "Noord-Holland",
+      "countryOrRegion": "NL"
+    }
+  },
+  {
+    "id": "f8631117-d1ba-4c2d-98da-2fc081441e92",
+    "createdDateTime": "2026-01-05T23:13:15Z",
+    "userDisplayName": "J Wambua",
+    "userPrincipalName": "j.wambua@corp.example",
+    "userId": "7a8bdf04-4c51-4c95-97ae-692d37d8074a",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "203.0.113.77",
+    "clientAppUsed": "Browser",
+    "correlationId": "0107e341-3d6c-4c15-8cdd-551435480c79",
+    "conditionalAccessStatus": "notApplied",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 500121,
+      "failureReason": "Authentication failed during strong authentication request.",
+      "additionalDetails": "MFA denied; user declined the authentication"
+    },
+    "deviceDetail": {
+      "deviceId": "",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 142.0.0",
+      "isCompliant": false,
+      "isManaged": false,
+      "trustType": ""
+    },
+    "location": {
+      "city": "Amsterdam",
+      "state": "Noord-Holland",
+      "countryOrRegion": "NL"
+    }
+  },
+  {
+    "id": "aa2acb6d-24f7-4fd7-9d0e-1e143f5eb321",
+    "createdDateTime": "2026-01-05T23:12:37Z",
+    "userDisplayName": "J Wambua",
+    "userPrincipalName": "j.wambua@corp.example",
+    "userId": "7a8bdf04-4c51-4c95-97ae-692d37d8074a",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "203.0.113.77",
+    "clientAppUsed": "Browser",
+    "correlationId": "dad5a661-05c3-4cae-91a7-8f7ae958916f",
+    "conditionalAccessStatus": "notApplied",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 500121,
+      "failureReason": "Authentication failed during strong authentication request.",
+      "additionalDetails": "MFA denied; user declined the authentication"
+    },
+    "deviceDetail": {
+      "deviceId": "",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 142.0.0",
+      "isCompliant": false,
+      "isManaged": false,
+      "trustType": ""
+    },
+    "location": {
+      "city": "Amsterdam",
+      "state": "Noord-Holland",
+      "countryOrRegion": "NL"
+    }
+  },
+  {
+    "id": "78663960-7280-45cc-a715-900be4a3e17c",
+    "createdDateTime": "2026-01-05T23:11:58Z",
+    "userDisplayName": "J Wambua",
+    "userPrincipalName": "j.wambua@corp.example",
+    "userId": "7a8bdf04-4c51-4c95-97ae-692d37d8074a",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "203.0.113.77",
+    "clientAppUsed": "Browser",
+    "correlationId": "36e62f9f-b570-42f2-a135-caada1815fa4",
+    "conditionalAccessStatus": "notApplied",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 500121,
+      "failureReason": "Authentication failed during strong authentication request.",
+      "additionalDetails": "MFA denied; user did not respond to mobile app notification"
+    },
+    "deviceDetail": {
+      "deviceId": "",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 142.0.0",
+      "isCompliant": false,
+      "isManaged": false,
+      "trustType": ""
+    },
+    "location": {
+      "city": "Amsterdam",
+      "state": "Noord-Holland",
+      "countryOrRegion": "NL"
+    }
+  },
+  {
+    "id": "bc270b30-9655-4b17-b419-92e1a4dbf68a",
+    "createdDateTime": "2026-01-05T23:11:24Z",
+    "userDisplayName": "J Wambua",
+    "userPrincipalName": "j.wambua@corp.example",
+    "userId": "7a8bdf04-4c51-4c95-97ae-692d37d8074a",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "203.0.113.77",
+    "clientAppUsed": "Browser",
+    "correlationId": "bf62ec6a-f6a7-45c5-baf5-178e874e14bd",
+    "conditionalAccessStatus": "notApplied",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 500121,
+      "failureReason": "Authentication failed during strong authentication request.",
+      "additionalDetails": "MFA denied; user declined the authentication"
+    },
+    "deviceDetail": {
+      "deviceId": "",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 142.0.0",
+      "isCompliant": false,
+      "isManaged": false,
+      "trustType": ""
+    },
+    "location": {
+      "city": "Amsterdam",
+      "state": "Noord-Holland",
+      "countryOrRegion": "NL"
+    }
+  },
+  {
+    "id": "7708c444-87d4-4764-bf9b-f39617009d97",
+    "createdDateTime": "2026-01-05T23:10:52Z",
+    "userDisplayName": "J Wambua",
+    "userPrincipalName": "j.wambua@corp.example",
+    "userId": "7a8bdf04-4c51-4c95-97ae-692d37d8074a",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "203.0.113.77",
+    "clientAppUsed": "Browser",
+    "correlationId": "ab934631-cc62-47b9-b3c7-924dbd6e05a4",
+    "conditionalAccessStatus": "notApplied",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 500121,
+      "failureReason": "Authentication failed during strong authentication request.",
+      "additionalDetails": "MFA denied; user declined the authentication"
+    },
+    "deviceDetail": {
+      "deviceId": "",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 142.0.0",
+      "isCompliant": false,
+      "isManaged": false,
+      "trustType": ""
+    },
+    "location": {
+      "city": "Amsterdam",
+      "state": "Noord-Holland",
+      "countryOrRegion": "NL"
+    }
+  },
+  {
+    "id": "3fe21550-e201-4b71-b5d1-f8c6e0cb5559",
+    "createdDateTime": "2026-01-05T19:00:04Z",
+    "userDisplayName": "Svc-Reports",
+    "userPrincipalName": "svc-reports@corp.example",
+    "userId": "595a762e-ec3a-4aba-b835-7a0961b8578b",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Mobile Apps and Desktop clients",
+    "correlationId": "a255955f-974d-4199-ad64-33112632cf67",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": null
+    },
+    "deviceDetail": {
+      "deviceId": "",
+      "displayName": "",
+      "operatingSystem": "",
+      "browser": "Python Requests 2.32",
+      "isCompliant": false,
+      "isManaged": false,
+      "trustType": ""
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "b17588f6-95d4-4252-a45a-3625005bc7c0",
+    "createdDateTime": "2026-01-05T18:15:00Z",
+    "userDisplayName": "P Musyoka",
+    "userPrincipalName": "p.musyoka@corp.example",
+    "userId": "54c25f6b-d0d2-4845-b15e-9e1da8c07c1a",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "198.51.100.55",
+    "clientAppUsed": "Browser",
+    "correlationId": "60be98f8-c819-4e70-a762-b41a3955fa09",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "",
+      "displayName": "",
+      "operatingSystem": "Ios 18.6",
+      "browser": "Mobile Safari 18.6",
+      "isCompliant": false,
+      "isManaged": false,
+      "trustType": ""
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "05595e23-ae2c-4c59-9baf-347cadd3706e",
+    "createdDateTime": "2026-01-05T17:18:00Z",
+    "userDisplayName": "W Kibet",
+    "userPrincipalName": "w.kibet@corp.example",
+    "userId": "b74b07e1-88c0-4daa-9211-92cac75e7724",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "198.51.100.59",
+    "clientAppUsed": "Browser",
+    "correlationId": "19baa34e-337e-42f4-89cb-acedf635e714",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "",
+      "displayName": "",
+      "operatingSystem": "Ios 18.6",
+      "browser": "Mobile Safari 18.6",
+      "isCompliant": false,
+      "isManaged": false,
+      "trustType": ""
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "c8214bc0-060c-4f99-8971-4dbef2d8e78c",
+    "createdDateTime": "2026-01-05T17:10:00Z",
+    "userDisplayName": "S Okoth",
+    "userPrincipalName": "s.okoth@corp.example",
+    "userId": "305c139b-58ff-4dd0-b2eb-89e8cf7edbef",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "198.51.100.57",
+    "clientAppUsed": "Browser",
+    "correlationId": "00654922-539b-440d-801f-b7924cda53d8",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "",
+      "displayName": "",
+      "operatingSystem": "Ios 18.6",
+      "browser": "Mobile Safari 18.6",
+      "isCompliant": false,
+      "isManaged": false,
+      "trustType": ""
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "af8f6d9a-14cc-4eb8-a91c-23e9bcd81e6c",
+    "createdDateTime": "2026-01-05T16:53:00Z",
+    "userDisplayName": "C Odhiambo",
+    "userPrincipalName": "c.odhiambo@corp.example",
+    "userId": "02dda59b-d365-43e2-ae8d-2653dda09d7a",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "198.51.100.42",
+    "clientAppUsed": "Browser",
+    "correlationId": "b06542c3-0a55-4edd-9584-3c12785b3e35",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "",
+      "displayName": "",
+      "operatingSystem": "Ios 18.6",
+      "browser": "Mobile Safari 18.6",
+      "isCompliant": false,
+      "isManaged": false,
+      "trustType": ""
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "e52794c2-2a06-4578-8d3e-b8b274f6465f",
+    "createdDateTime": "2026-01-05T16:11:00Z",
+    "userDisplayName": "L Akinyi",
+    "userPrincipalName": "l.akinyi@corp.example",
+    "userId": "b24bd542-ae95-4e5e-9e2a-69883276bc2c",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "198.51.100.51",
+    "clientAppUsed": "Browser",
+    "correlationId": "ab5d295a-3903-48c0-954b-bf888fc815b9",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "",
+      "displayName": "",
+      "operatingSystem": "Ios 18.6",
+      "browser": "Mobile Safari 18.6",
+      "isCompliant": false,
+      "isManaged": false,
+      "trustType": ""
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "7dd2bfd2-0393-4464-b8c3-3a48ab866e32",
+    "createdDateTime": "2026-01-05T12:43:02Z",
+    "userDisplayName": "A Kamau",
+    "userPrincipalName": "a.kamau@corp.example",
+    "userId": "f1640ff8-d059-403c-b0d5-295ffc6e627d",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "c1d14d90-ee2c-4858-8d81-6a7eb5d1f58d",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "8ee674ba-8cf4-4076-8f6e-7c5e3c7f3889",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "4f6dff88-18a0-4b90-a5f0-135acf786f4f",
+    "createdDateTime": "2026-01-05T12:41:25Z",
+    "userDisplayName": "M Rotich",
+    "userPrincipalName": "m.rotich@corp.example",
+    "userId": "7ad43197-4045-456d-bafa-5be51e1e2cf4",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "23510f92-847c-4f28-8a31-c224e96db0b8",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "bcee1eeb-aae2-4f27-9893-33598c69d1d4",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "cec33d6b-58e7-41b6-a257-34007f06629b",
+    "createdDateTime": "2026-01-05T12:33:09Z",
+    "userDisplayName": "D Wairimu",
+    "userPrincipalName": "d.wairimu@corp.example",
+    "userId": "32d394ac-3f83-473d-adbc-ca9041142dae",
+    "appId": "771c41ae-3218-4492-a2a3-f5b7aae8ec3d",
+    "appDisplayName": "Microsoft Teams",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "c7403506-79db-4785-81ad-190bf369b00f",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "a1c4820c-ec27-4ecb-b7c0-050502343ff0",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Chrome 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "dab7be20-0ddf-4a01-9aae-1f584c30cba2",
+    "createdDateTime": "2026-01-05T12:10:23Z",
+    "userDisplayName": "B Otieno",
+    "userPrincipalName": "b.otieno@corp.example",
+    "userId": "9a2f79e6-0b1a-4bce-901b-a04516f81cdd",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "afe711a2-f26f-4421-9c89-78fa6cd31354",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "6597fe15-6e4e-449d-bcfa-a2cd5cf991cd",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "c9bb6087-c5e7-4a69-ba21-b8ec99ec4ea8",
+    "createdDateTime": "2026-01-05T12:03:01Z",
+    "userDisplayName": "P Wekesa",
+    "userPrincipalName": "p.wekesa@corp.example",
+    "userId": "76c77ff1-2e84-4184-9c3d-e6627ec56be3",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "107514aa-0835-482f-ba63-a2e823f6114d",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "ef005975-efd3-473c-b818-972640025d09",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "54edc27c-cd10-45cf-87e9-ee62972ac2be",
+    "createdDateTime": "2026-01-05T12:00:49Z",
+    "userDisplayName": "O Barasa",
+    "userPrincipalName": "o.barasa@corp.example",
+    "userId": "d8685fae-e505-47e5-a1a3-97e01b399179",
+    "appId": "b0f94adc-0ac3-46cb-bb52-cecbf41673e5",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "b7eadd05-4a37-4719-b52b-d46993abb21e",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "6a451d54-9221-4e13-a9bf-0ee9e9fecddf",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  },
+  {
+    "id": "75fcdca5-bcb4-4bb8-9cd0-02ff635d429d",
+    "createdDateTime": "2026-01-05T12:00:35Z",
+    "userDisplayName": "H Abdi",
+    "userPrincipalName": "h.abdi@corp.example",
+    "userId": "ec9a24c8-99f3-4dd1-b821-84c3bb92870b",
+    "appId": "ab37b23d-c031-4ced-86aa-2691c368e777",
+    "appDisplayName": "OfficeHome",
+    "ipAddress": "192.0.2.10",
+    "clientAppUsed": "Browser",
+    "correlationId": "da445b01-e2ca-49ef-adb3-de62ef5fbaee",
+    "conditionalAccessStatus": "success",
+    "isInteractive": true,
+    "riskDetail": "none",
+    "riskLevelAggregated": "none",
+    "riskLevelDuringSignIn": "none",
+    "riskState": "none",
+    "riskEventTypes": [],
+    "resourceDisplayName": "Microsoft Graph",
+    "resourceId": "00b6e67a-7a2a-4c2b-8180-60a7da1de808",
+    "status": {
+      "errorCode": 0,
+      "failureReason": "Other.",
+      "additionalDetails": "MFA requirement satisfied by claim in the token"
+    },
+    "deviceDetail": {
+      "deviceId": "6a9c7c8b-79d4-4075-897c-ea5a0ebdfe40",
+      "displayName": "",
+      "operatingSystem": "Windows10",
+      "browser": "Edge 143.0.0",
+      "isCompliant": true,
+      "isManaged": true,
+      "trustType": "Microsoft Entra joined"
+    },
+    "location": {
+      "city": "Nairobi",
+      "state": "Nairobi Area",
+      "countryOrRegion": "KE"
+    }
+  }
+]

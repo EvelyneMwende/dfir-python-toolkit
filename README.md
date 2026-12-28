@@ -1,14 +1,18 @@
+![DFIR Python Toolkit](assets/banner.png)
+
 # DFIR Python Toolkit
+
+[![tests](https://github.com/EvelyneMwende/dfir-python-toolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/EvelyneMwende/dfir-python-toolkit/actions/workflows/tests.yml)
 
 Small, readable Python scripts for common digital forensics and incident response tasks. They need Python 3.9 or later and nothing else, so they are easy to review and to run on an offline analysis machine.
 
-| Script | What it does |
-| --- | --- |
-| `evidence_hash.py` | Records SHA-256 and MD5 hashes for an evidence folder, then shows what changed, went missing or was added |
-| `timestamp_decoder.py` | Lists the plausible meanings of a raw timestamp: Unix, Windows FILETIME, WebKit, Apple Cocoa and .NET |
-| `ioc_extractor.py` | Extracts URLs, domains, email addresses, IPv4 addresses and hashes from text or a saved email, and defangs the output |
-| `powershell_decoder.py` | Decodes PowerShell `-EncodedCommand` values found in logs, without running them |
-| `logon_triage.py` | Highlights password spraying, failures followed by success, new source addresses and out-of-hours logons in a Microsoft Entra export or a simple CSV |
+| | Script | What it does |
+| --- | --- | --- |
+| <img src="assets/evidence_hash.svg" width="40" alt=""> | [`evidence_hash.py`](evidence_hash.py) | Records SHA-256 and MD5 hashes for an evidence folder, then shows what changed, went missing or was added |
+| <img src="assets/timestamp_decoder.svg" width="40" alt=""> | [`timestamp_decoder.py`](timestamp_decoder.py) | Lists the plausible meanings of a raw timestamp: Unix, Windows FILETIME, WebKit, Apple Cocoa and .NET |
+| <img src="assets/ioc_extractor.svg" width="40" alt=""> | [`ioc_extractor.py`](ioc_extractor.py) | Extracts URLs, domains, email addresses, IPv4 addresses and hashes from text or a saved email, and defangs the output |
+| <img src="assets/powershell_decoder.svg" width="40" alt=""> | [`powershell_decoder.py`](powershell_decoder.py) | Decodes PowerShell `-EncodedCommand` values found in logs, without running them |
+| <img src="assets/logon_triage.svg" width="40" alt=""> | [`logon_triage.py`](logon_triage.py) | Highlights password spraying, failures followed by success, new source addresses and out-of-hours logons in a Microsoft Entra download (CSV or JSON) or a simple CSV |
 
 New scripts are added as they are ready. See the [roadmap](ROADMAP.md) for what comes next and why.
 
@@ -29,17 +33,15 @@ The samples follow one invented incident, the same one as [The Midnight Login](h
 
 | File | Modelled on | What is in it |
 | --- | --- | --- |
-| `entra_signins.csv` | A Microsoft Entra sign-in export | A working week for 20 staff and a service account, with a password spray, a stolen account, a business trip and staff working from home |
-| `phishing_email.eml` | A message saved from a mail client | Full routing headers, encoded text and HTML parts, and an attachment |
-| `security_4688.txt` | Output of `wevtutil qe Security /f:text` | Process creation events, including a monitoring agent that uses encoded commands legitimately |
-| `artefact_timestamps.txt` | Values copied from different artefacts | One night recorded in six time formats |
+| `entra_signins.csv` | A Microsoft Entra sign-in download, with all 53 columns | Two weeks for 40 staff and a service account: a password spray and a stolen account, among a business trip, staff working from home and a phone retrying an old password |
+| `entra_signins.json` | The JSON version of the same download | The day and night of the attack |
+| `phishing_email.eml` | A message saved from a mail client | Full routing and authentication headers, encoded text and HTML parts, and an attachment |
+| `security_4688.txt` | Output of `wevtutil qe Security /f:text` | 238 process creation events, including a monitoring agent that uses encoded commands legitimately |
+| `artefact_timestamps.txt` | Values copied from different artefacts | Seven moments from one incident, in the formats that each artefact uses |
 
-`samples/make_samples.py` rebuilds all four. From the sign-in log, `logon_triage.py` reaches this:
+`samples/make_samples.py` rebuilds all of them. In the sign-in log, `logon_triage.py` picks one account out of 882 finished sign-ins:
 
-```
-Review first: j.wambua@corp.example from 203.0.113.77 (failures then success, new source, out of hours)
-22 findings from 294 logons
-```
+![Output of logon_triage.py, with one account highlighted for review first](assets/logon_triage_output.png)
 
 Add `--help` to any script to see its options.
 
@@ -55,6 +57,8 @@ Add `--help` to any script to see its options.
 ```
 python -m unittest
 ```
+
+The 35 tests compare results with independent calculations, run every command shown here, and feed the scripts damaged and random data. They run on Windows and Linux after every change.
 
 ## Disclaimer
 

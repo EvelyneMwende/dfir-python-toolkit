@@ -6,13 +6,13 @@
 
 Small, readable Python scripts for common digital forensics and incident response tasks. They need Python 3.9 or later and nothing else, so they are easy to review and to run on an offline analysis machine.
 
-| | Script | What it does |
-| --- | --- | --- |
-| <img src="assets/evidence_hash.svg" width="40" alt=""> | [`evidence_hash.py`](evidence_hash.py) | Records SHA-256 and MD5 hashes for an evidence folder, then shows what changed, went missing or was added |
-| <img src="assets/timestamp_decoder.svg" width="40" alt=""> | [`timestamp_decoder.py`](timestamp_decoder.py) | Lists the plausible meanings of a raw timestamp: Unix, Windows FILETIME, WebKit, Apple Cocoa and .NET |
-| <img src="assets/ioc_extractor.svg" width="40" alt=""> | [`ioc_extractor.py`](ioc_extractor.py) | Extracts URLs, domains, email addresses, IPv4 addresses and hashes from text or a saved email, and defangs the output |
-| <img src="assets/powershell_decoder.svg" width="40" alt=""> | [`powershell_decoder.py`](powershell_decoder.py) | Decodes PowerShell `-EncodedCommand` values found in logs, without running them |
-| <img src="assets/logon_triage.svg" width="40" alt=""> | [`logon_triage.py`](logon_triage.py) | Highlights password spraying, failures followed by success, new source addresses and out-of-hours logons in a Microsoft Entra download (CSV or JSON) or a simple CSV |
+| Script | What it does |
+| --- | --- |
+| <img src="assets/evidence_hash.svg" width="40" height="40" alt=""><br>[`evidence_hash.py`](evidence_hash.py) | Records SHA-256 and MD5 hashes for an evidence folder, then shows what changed, went missing or was added |
+| <img src="assets/timestamp_decoder.svg" width="40" height="40" alt=""><br>[`timestamp_decoder.py`](timestamp_decoder.py) | Lists the plausible meanings of a raw timestamp: Unix, Windows FILETIME, WebKit, Apple Cocoa and .NET |
+| <img src="assets/ioc_extractor.svg" width="40" height="40" alt=""><br>[`ioc_extractor.py`](ioc_extractor.py) | Extracts URLs, domains, email addresses, IPv4 addresses and hashes from text or a saved email, and defangs the output |
+| <img src="assets/powershell_decoder.svg" width="40" height="40" alt=""><br>[`powershell_decoder.py`](powershell_decoder.py) | Decodes PowerShell `-EncodedCommand` values found in logs, without running them |
+| <img src="assets/logon_triage.svg" width="40" height="40" alt=""><br>[`logon_triage.py`](logon_triage.py) | Highlights password spraying, failures followed by success, new source addresses and out-of-hours logons in a Microsoft Entra download (CSV or JSON) or a simple CSV |
 
 New scripts are added as they are ready. See the [roadmap](ROADMAP.md) for what comes next and why.
 

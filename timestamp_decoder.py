@@ -3,6 +3,7 @@
 
   python timestamp_decoder.py 134121284400000000
   python timestamp_decoder.py 1767571200 --offset +03:00
+  python timestamp_decoder.py --file samples/artefact_timestamps.txt
 
 Every format that gives a plausible date is listed, because a bare number can
 fit more than one. Confirm the format against the artefact it came from.
@@ -44,25 +45,39 @@ def decode(value, first_year=1995, last_year=2040):
             when = epoch + timedelta(microseconds=int(value * 10**6 / units))
         except OverflowError:
             continue
-        if first_year <= when.year <= last_year:
+        # A small number read in a very fine unit lands on the epoch itself, which means nothing.
+        if first_year <= when.year <= last_year and when - epoch > timedelta(days=1):
             results.append((name, when))
     return results
 
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("values", nargs="+", help="decimal numbers, or hexadecimal starting with 0x")
+    parser.add_argument("values", nargs="*", help="decimal numbers, or hexadecimal starting with 0x")
+    parser.add_argument("--file", help="text file with a number at the start of each line, then any note")
     parser.add_argument("--offset", type=parse_offset, help="also show local time, for example +03:00")
     args = parser.parse_args(argv)
+    items = [(text, "") for text in args.values]
+    if args.file:
+        try:
+            with open(args.file, encoding="utf-8-sig") as handle:
+                for line in handle:
+                    text, _, note = line.strip().partition(" ")
+                    if text and not text.startswith("#"):
+                        items.append((text, note.strip()))
+        except OSError as error:
+            parser.error(f"{args.file}: {error.strerror}")
+    if not items:
+        parser.error("give at least one number, or --file")
     status = 0
-    for text in args.values:
+    for text, note in items:
         try:
             value = Decimal(int(text, 16)) if text.lower().startswith("0x") else Decimal(text)
             if not value.is_finite():
                 raise ValueError
         except (InvalidOperation, ValueError):
             parser.error(f"not a number: {text}")
-        print(text)
+        print(f"{text}  {note}".rstrip())
         matches = decode(value)
         for name, when in matches:
             local = f"   {when.astimezone(args.offset).isoformat(sep=' ')}" if args.offset else ""

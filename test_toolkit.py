@@ -14,6 +14,8 @@ import logon_triage
 import powershell_decoder
 import timestamp_decoder
 
+SAMPLES = Path(__file__).parent / "samples"
+
 
 def quiet(function, *args):
     with contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()):
@@ -50,6 +52,10 @@ class EvidenceHash(unittest.TestCase):
 
 
 class Timestamps(unittest.TestCase):
+    def test_sample_file_and_epoch_noise(self):
+        self.assertEqual(quiet(timestamp_decoder.main, ["--file", str(SAMPLES / "artefact_timestamps.txt")]), 0)
+        self.assertEqual([name for name, _ in timestamp_decoder.decode(Decimal(1767657927))], ["Unix seconds"])
+
     def test_each_format(self):
         when = datetime(2026, 1, 5, tzinfo=timezone.utc)
         for name, (epoch, units) in timestamp_decoder.FORMATS.items():
@@ -73,6 +79,16 @@ class Indicators(unittest.TestCase):
             ("email", "pay@supplier.example"), ("ipv4", "203.0.113.77"), ("ipv4", "10.0.0.5"), ("sha256", "a" * 64)})
         self.assertNotIn(("ipv4", "10.0.0.5"), ioc_extractor.extract(text, include_private=False))
 
+    def test_email_is_decoded_and_noise_ignored(self):
+        text = ioc_extractor.read_email((SAMPLES / "phishing_email.eml").read_bytes())
+        found = ioc_extractor.extract(text)
+        # The tracking image is only inside the Base64 part.
+        self.assertIn(("url", "https://supplier-invoices.example/t/9f2c.gif"), found)
+        self.assertIn(("email", "billing-desk@invoice-support.example"), found)
+        self.assertEqual(sum(kind == "sha256" for kind, _ in found), 1)
+        domains = {value for kind, value in found if kind == "domain"}
+        self.assertTrue(domains and all(value.endswith(".example") for value in domains), domains)
+
     def test_defang(self):
         self.assertEqual(ioc_extractor.defang("url", "https://a.example/x"), "hxxps://a[.]example/x")
 
@@ -85,6 +101,12 @@ class PowerShell(unittest.TestCase):
             self.assertEqual(powershell_decoder.decode_line(f"powershell.exe {flag} {encode(outer)}"), [outer, inner])
         self.assertEqual(powershell_decoder.decode_line("powershell -ExecutionPolicy RemoteSignedPolicy"), [])
         self.assertEqual(powershell_decoder.decode_line("app.exe -encoding AAAAAAAAAAAAAAAA"), [])
+
+    def test_windows_export(self):
+        lines = (SAMPLES / "security_4688.txt").read_text(encoding="utf-8").splitlines()
+        decoded = [text for line in lines for text in powershell_decoder.decode_line(line)]
+        self.assertEqual(sum("Win32_LogicalDisk" in text for text in decoded), 4)
+        self.assertTrue(any(text.startswith("Copy-Item") for text in decoded))
 
     def test_traits(self):
         self.assertEqual(powershell_decoder.traits("iex (New-Object Net.WebClient)"),
@@ -109,6 +131,13 @@ class Logons(unittest.TestCase):
         zone = timestamp_decoder.parse_offset("+03:00")
         rows = ["2026-01-05T05:00:00Z,amina,10.0.0.1,success", "2026-01-05T17:00:00Z,amina,203.0.113.9,success"]
         self.assertEqual(self.checks(rows, zone=zone), ["new source", "out of hours"])
+
+    def test_entra_export_singles_out_the_attack(self):
+        with open(SAMPLES / "entra_signins.csv", newline="", encoding="utf-8") as handle:
+            events = logon_triage.load(handle)
+        findings = logon_triage.triage(events, timestamp_decoder.parse_offset("+03:00"))
+        self.assertEqual(list(logon_triage.review_first(findings)), [("j.wambua@corp.example", "203.0.113.77")])
+        self.assertIn(("password spray", "203.0.113.201"), {(f[1], f[3]) for f in findings})
 
     def test_bad_input(self):
         with self.assertRaises(ValueError):

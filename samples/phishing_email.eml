@@ -1,0 +1,65 @@
+Return-Path: <accounts@supplier-invoices.example>
+Received: from mx01.corp.example (10.20.0.25) by mbx02.corp.example
+ (10.20.0.31) with ESMTPS; Mon, 05 Jan 2026 16:42:09 +0300
+Received: from mail.supplier-invoices.example (mail.supplier-invoices.example
+ [203.0.113.140]) by mx01.corp.example with ESMTPS id 4dkR7x2Lq9z3vB for
+ <j.wambua@corp.example>; Mon, 05 Jan 2026 16:42:08 +0300
+Received: from [127.0.0.1] (localhost) by mail.supplier-invoices.example with
+ ESMTPA; Mon, 05 Jan 2026 13:42:05 +0000
+Authentication-Results: mx01.corp.example; spf=softfail
+ smtp.mailfrom=supplier-invoices.example; dkim=none; dmarc=fail
+ header.from=supplier-invoices.example
+From: "Accounts Receivable" <accounts@supplier-invoices.example>
+Reply-To: billing-desk@invoice-support.example
+To: j.wambua@corp.example
+Subject: Overdue invoice INV-20418, action required today
+Date: Mon, 05 Jan 2026 16:42:05 +0300
+Message-ID: <20260105134205.7F31A2@mail.supplier-invoices.example>
+X-Mailer: PHPMailer 6.9.1
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="----=_Part_81023_1187702.1767620525"
+
+------=_Part_81023_1187702.1767620525
+Content-Type: multipart/alternative;
+ boundary="----=_Part_81024_5520931.1767620525"
+
+------=_Part_81024_5520931.1767620525
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Dear customer,
+
+Invoice INV-20418 is 14 days overdue. A late fee applies from midnight.
+
+View the invoice: https://supplier-invoices.example/corp/login?id=3DINV-20418=
+&u=3Dj.wambua
+
+Accounts Receivable
+
+------=_Part_81024_5520931.1767620525
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: base64
+MIME-Version: 1.0
+
+PGh0bWw+PGJvZHkgc3R5bGU9ImZvbnQtZmFtaWx5OkFyaWFsIj4KPHA+RGVhciBjdXN0b21lciw8
+L3A+PHA+SW52b2ljZSA8Yj5JTlYtMjA0MTg8L2I+IGlzIDE0IGRheXMgb3ZlcmR1ZS4gQSBsYXRl
+IGZlZSBhcHBsaWVzIGZyb20gbWlkbmlnaHQuPC9wPgo8cD48YSBocmVmPSJodHRwczovL3N1cHBs
+aWVyLWludm9pY2VzLmV4YW1wbGUvY29ycC9sb2dpbj9pZD1JTlYtMjA0MTgmdT1qLndhbWJ1YSI+
+aHR0cHM6Ly9wb3J0YWwuY29ycC5leGFtcGxlL2ludm9pY2VzL0lOVi0yMDQxODwvYT48L3A+Cjxp
+bWcgc3JjPSJodHRwczovL3N1cHBsaWVyLWludm9pY2VzLmV4YW1wbGUvdC85ZjJjLmdpZiIgd2lk
+dGg9IjEiIGhlaWdodD0iMSI+PC9ib2R5PjwvaHRtbD4K
+
+------=_Part_81024_5520931.1767620525--
+
+------=_Part_81023_1187702.1767620525
+Content-Type: application/pdf
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="INV-20418.pdf"
+MIME-Version: 1.0
+
+JVBERi0xLjQKMSAwIG9iajw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAyIDAgUj4+ZW5kb2JqCjIgMCBv
+Ymo8PC9UeXBlL1BhZ2VzL0tpZHNbMyAwIFJdL0NvdW50IDE+PmVuZG9iagozIDAgb2JqPDwvVHlw
+ZS9QYWdlL1BhcmVudCAyIDAgUi9NZWRpYUJveFswIDAgMzAwIDEwMF0+PmVuZG9iagp0cmFpbGVy
+PDwvUm9vdCAxIDAgUj4+CiUlRU9GCg==
+
+------=_Part_81023_1187702.1767620525--

@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Decode PowerShell -EncodedCommand values found in logs, without running them.
 
-  python powershell_decoder.py samples/process_log.txt
+  python powershell_decoder.py samples/security_4688.txt
+
+Reads any text log, such as the output of: wevtutil qe Security /f:text
 
 Each decoded command is printed with any traits worth a closer look. Commands
 encoded inside other commands are unwrapped too. A trait is a lead, not proof:

@@ -1,25 +1,30 @@
 #!/usr/bin/env python3
 """Pull indicators of compromise out of emails, logs, notes or reports.
 
-  python ioc_extractor.py samples/phishing_email.txt
+  python ioc_extractor.py samples/phishing_email.eml
   python ioc_extractor.py report.txt notes.txt --csv iocs.csv
 
 Finds URLs, domains, email addresses, IPv4 addresses and MD5, SHA-1 and
-SHA-256 hashes, including defanged ones such as hxxp://bad[.]example. Output is
+SHA-256 hashes, including defanged ones such as hxxp://bad[.]example. In a saved
+email (.eml) the encoded parts are decoded and attachments are hashed. Output is
 defanged unless --live is given, so nobody opens a link by accident.
 """
 import argparse
 import csv
+import hashlib
 import ipaddress
 import re
 import sys
 from collections import Counter
+from email import message_from_bytes, policy
 from urllib.parse import urlsplit
 
 # Names ending in these are treated as files, not domains.
 FILE_ENDINGS = set("bat bin cfg conf csv dat dll doc docx evtx exe gif htm html ini jpg jpeg js json lnk log "
                    "msi pdf php png ps1 pst py rar reg sys tmp txt vbs xls xlsx xml zip".split())
 PRIVATE = [ipaddress.ip_network(n) for n in ("10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16", "127.0.0.0/8")]
+# Labels inside an Authentication-Results header that look like domains.
+HEADER_LABELS = {"header.from", "header.d", "header.i", "header.s", "smtp.mailfrom", "smtp.helo", "smtp.auth"}
 LABEL = r"[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?"
 DOMAIN = rf"(?:{LABEL}\.)+[a-zA-Z]{{2,24}}"
 PATTERNS = {
@@ -56,20 +61,25 @@ def is_ipv4(text):
         return False
 
 
+def url_host(url):
+    try:
+        return urlsplit(url).hostname or ""
+    except ValueError:
+        return ""
+
+
 def extract(text, include_private=True):
     """Return a Counter keyed by (kind, indicator)."""
     text, found = refang(text), Counter()
+    # Reduce each URL to its host before looking for domains and addresses, so
+    # that names inside a path or query are not mistaken for domains.
+    hosts_only = PATTERNS["url"].sub(lambda match: " " + url_host(match.group()) + " ", text)
     for kind, pattern in PATTERNS.items():
-        for match in pattern.findall(text):
+        for match in pattern.findall(hosts_only if kind in ("domain", "ipv4") else text):
             value = match
             if kind == "url":
                 value = match.rstrip(".,;:!?)")
-                try:
-                    host = urlsplit(value).hostname or ""
-                except ValueError:
-                    continue
-                # The domain and IPv4 patterns count the host separately.
-                if not host:
+                if not url_host(value):
                     continue
             elif kind == "ipv4":
                 if not is_ipv4(value):
@@ -78,12 +88,32 @@ def extract(text, include_private=True):
                     continue
             elif kind == "domain":
                 value = value.lower()
-                if value.rsplit(".", 1)[1] in FILE_ENDINGS:
+                if value in HEADER_LABELS or value.rsplit(".", 1)[1] in FILE_ENDINGS:
                     continue
             else:
                 value = value.lower()
             found[kind, value] += 1
     return found
+
+
+def read_email(raw):
+    """Return the searchable text of a saved email, with a SHA-256 line for each attachment."""
+    message = message_from_bytes(raw, policy=policy.default)
+    # These headers look like email addresses or domains but identify the message, not a sender.
+    skip = {"message-id", "references", "in-reply-to"}
+    pieces = [f"{name}: {value}" for name, value in message.items() if name.lower() not in skip]
+    for part in message.walk():
+        if part.is_multipart():
+            continue
+        if part.get_filename() or part.get_content_maintype() != "text":
+            pieces.append(hashlib.sha256(part.get_payload(decode=True) or b"").hexdigest())
+        else:
+            data = part.get_payload(decode=True) or b""
+            try:
+                pieces.append(data.decode(part.get_content_charset() or "utf-8", errors="replace"))
+            except LookupError:  # unknown or invented character set
+                pieces.append(data.decode("utf-8", errors="replace"))
+    return "\n".join(pieces)
 
 
 def main(argv=None):
@@ -100,10 +130,11 @@ def main(argv=None):
             text = sys.stdin.read()
         else:
             try:
-                with open(name, encoding="utf-8", errors="replace") as handle:
-                    text = handle.read()
+                with open(name, "rb") as handle:
+                    raw = handle.read()
             except OSError as error:
                 parser.error(f"{name}: {error.strerror}")
+            text = read_email(raw) if name.lower().endswith(".eml") else raw.decode("utf-8", errors="replace")
         found += extract(text, not args.no_private)
 
     order = list(PATTERNS)

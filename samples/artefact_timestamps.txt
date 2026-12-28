@@ -1,0 +1,7 @@
+# value  where it was found
+13412094462318000  Chrome History, visits.visit_time (WebKit)
+134121298904471820  NTFS $MFT, docs.zip created (FILETIME)
+1767657139204  Web proxy JSON log, event time (Unix milliseconds)
+789347638  iPhone notification for the approved MFA prompt (Apple Cocoa)
+1767657927  Linux log server, message received (Unix seconds)
+639032516460000000  VPN client database, session start (.NET ticks)

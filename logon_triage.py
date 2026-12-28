@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Highlight logons worth reviewing first in a CSV export.
 
-  python logon_triage.py samples/logons.csv --offset +03:00
+  python logon_triage.py samples/entra_signins.csv --offset +03:00
 
-The CSV needs the columns time, user, source_ip and result, where result is
-success or failure and time is ISO 8601. Times without an offset are read as UTC.
+Works on a Microsoft Entra sign-in export as downloaded, or on any CSV with the
+columns time, user, source_ip and result (success or failure). Times must be
+ISO 8601, and those without an offset are read as UTC. Rows marked Interrupted
+are skipped, because the sign-in had not finished.
 
 Four checks are made:
   failures then success   several failed attempts, then one that worked
@@ -12,7 +14,8 @@ Four checks are made:
   new source              a success from an address that user has not used before
   out of hours            a success outside working hours or on a weekend
 
-Findings are leads for an investigator, not conclusions.
+An account whose failures ended in a success, and that trips another check
+from the same address, is listed under "Review first". Findings are leads for an investigator, not conclusions.
 """
 import argparse
 import csv
@@ -22,21 +25,33 @@ from datetime import datetime, timedelta, timezone
 
 from timestamp_decoder import parse_offset
 
-COLUMNS = {"time", "user", "source_ip", "result"}
+# Our name for each column, then the names used by known exports.
+COLUMNS = {
+    "time": ("time", "date (utc)"),
+    "user": ("user", "username"),
+    "source_ip": ("source_ip", "ip address"),
+    "result": ("result", "status"),
+}
 
 
 def load(handle):
     reader = csv.DictReader(handle)
-    missing = COLUMNS - set(reader.fieldnames or [])
+    present = {name.strip().lower(): name for name in reader.fieldnames or []}
+    # Later names win, because an Entra export has both "User" and "Username".
+    chosen = {ours: next((present[n] for n in reversed(names) if n in present), None) for ours, names in COLUMNS.items()}
+    missing = [ours for ours, name in chosen.items() if name is None]
     if missing:
-        raise ValueError(f"missing columns: {', '.join(sorted(missing))}")
+        raise ValueError(f"missing columns: {', '.join(missing)}")
     events = []
-    for number, row in enumerate(reader, 2):
+    for number, source in enumerate(reader, 2):
+        row = {ours: source[name] for ours, name in chosen.items()}
         try:
             when = datetime.fromisoformat(row["time"].strip().replace("Z", "+00:00"))
         except (ValueError, AttributeError):
             raise ValueError(f"row {number}: unreadable time {row['time']!r}") from None
         result = (row["result"] or "").strip().lower()
+        if result == "interrupted":
+            continue
         if result not in ("success", "failure"):
             raise ValueError(f"row {number}: result must be success or failure")
         when = when.replace(tzinfo=timezone.utc) if when.tzinfo is None else when.astimezone(timezone.utc)
@@ -85,6 +100,17 @@ def triage(events, zone=timezone.utc, start=7, end=19, failures=5, spray=5, minu
     return findings
 
 
+def review_first(findings):
+    """Return {(user, ip): [checks]} for accounts whose failures ended in a success, plus another check.
+
+    A new address after hours is usually someone working from home, so it is not enough alone."""
+    seen = defaultdict(list)
+    for _, check, user, ip, _ in findings:
+        if check not in seen[user, ip]:
+            seen[user, ip].append(check)
+    return {key: checks for key, checks in seen.items() if len(checks) > 1 and "failures then success" in checks}
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("file")
@@ -103,7 +129,9 @@ def main(argv=None):
     findings = triage(events, args.offset, args.start, args.end, args.failures, args.spray, args.minutes)
     for when, check, user, ip, detail in findings:
         stamp = when.astimezone(args.offset).isoformat(sep=" ", timespec="seconds")
-        print(f"{stamp}  {check:22} {user:18} {ip:15} {detail}")
+        print(f"{stamp}  {check:22} {user:24} {ip:15} {detail}")
+    for (user, ip), checks in review_first(findings).items():
+        print(f"\nReview first: {user} from {ip} ({', '.join(checks)})")
     print(f"{len(findings)} findings from {len(events)} logons", file=sys.stderr)
     return 0
 

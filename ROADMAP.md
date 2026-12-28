@@ -20,7 +20,7 @@ A script is added only if every answer is yes:
 1. Does it answer a question that comes up in real investigations?
 2. Does it read a format that investigators actually receive, as exported?
 3. Does it save real effort, or explain something that larger tools hide?
-4. Can it run offline, with Python alone, without changing the evidence?
+4. Can it run offline, with Python alone, without changing the evidence? The one agreed exception is `mobile_money_review.py`, which may use the optional package `pdfplumber` to read PDF statements.
 5. Can it be tested against realistic sample data that includes ordinary activity as well as the attack?
 
 ## How a script is tested

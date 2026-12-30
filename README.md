@@ -29,7 +29,7 @@ python evidence_hash.py verify samples manifest.csv
 
 ## The sample data
 
-Most samples follow one invented incident, the same one as [The Midnight Login](https://evelynemwende.github.io), in the layouts that investigators receive. The attack sits among ordinary activity, so the scripts have to earn their findings.
+Most samples follow one invented incident, the same one as [The Midnight Login](https://evelynemwende.github.io/midnight-login/), in the layouts that investigators receive. The attack sits among ordinary activity, so the scripts have to earn their findings.
 
 | File | Modelled on | What is in it |
 | --- | --- | --- |
